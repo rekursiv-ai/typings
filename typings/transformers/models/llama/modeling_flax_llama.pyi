@@ -149,10 +149,7 @@ class FlaxLlamaModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., LLAMA_START_DOCSTRING)
 class FlaxLlamaModel(FlaxLlamaPreTrainedModel): ...
 
 class FlaxLlamaForCausalLMModule(nn.Module):
@@ -173,10 +170,7 @@ class FlaxLlamaForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., LLAMA_START_DOCSTRING)
 class FlaxLlamaForCausalLM(FlaxLlamaPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

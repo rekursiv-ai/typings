@@ -1,20 +1,8 @@
-from collections.abc import (
-    AsyncGenerator,
-    Callable,
-    Generator,
-    Sequence,
-)
+from collections.abc import AsyncGenerator, Callable, Generator, Sequence
 from enum import Enum
 from functools import partial
 from types import CodeType, FunctionType
-from typing import (
-    TYPE_CHECKING,
-    Any,
-    Literal,
-    TextIO,
-    TypeVar,
-    overload,
-)
+from typing import TYPE_CHECKING, Any, Literal, TextIO, TypeVar, overload
 
 import collections.abc
 

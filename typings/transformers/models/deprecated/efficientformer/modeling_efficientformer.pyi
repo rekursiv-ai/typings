@@ -179,10 +179,7 @@ class EfficientFormerPreTrainedModel(PreTrainedModel):
 EFFICIENTFORMER_START_DOCSTRING = ...
 EFFICIENTFORMER_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class EfficientFormerModel(EfficientFormerPreTrainedModel):
     def __init__(self, config: EfficientFormerConfig) -> None: ...
     @add_start_docstrings_to_model_forward(EFFICIENTFORMER_INPUTS_DOCSTRING)
@@ -201,10 +198,7 @@ class EfficientFormerModel(EfficientFormerPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | BaseModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class EfficientFormerForImageClassification(EfficientFormerPreTrainedModel):
     def __init__(self, config: EfficientFormerConfig) -> None: ...
     @add_start_docstrings_to_model_forward(EFFICIENTFORMER_INPUTS_DOCSTRING)
@@ -231,10 +225,7 @@ class EfficientFormerForImageClassificationWithTeacherOutput(ModelOutput):
     hidden_states: tuple[torch.FloatTensor] | None = ...
     attentions: tuple[torch.FloatTensor] | None = ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class EfficientFormerForImageClassificationWithTeacher(EfficientFormerPreTrainedModel):
     def __init__(self, config: EfficientFormerConfig) -> None: ...
     @add_start_docstrings_to_model_forward(EFFICIENTFORMER_INPUTS_DOCSTRING)

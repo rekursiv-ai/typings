@@ -146,10 +146,7 @@ class FlaxMistralModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()] | tuple[ndarray, ...], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MISTRAL_START_DOCSTRING,
-)
+@add_start_docstrings(..., MISTRAL_START_DOCSTRING)
 class FlaxMistralModel(FlaxMistralPreTrainedModel): ...
 
 class FlaxMistralForCausalLMModule(nn.Module):
@@ -170,10 +167,7 @@ class FlaxMistralForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[ndarray, ...], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MISTRAL_START_DOCSTRING,
-)
+@add_start_docstrings(..., MISTRAL_START_DOCSTRING)
 class FlaxMistralForCausalLM(FlaxMistralPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

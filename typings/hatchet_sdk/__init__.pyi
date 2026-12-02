@@ -37,10 +37,7 @@ class Hatchet:
         retries: int = 0,
         execution_timeout: timedelta | str = ...,
         schedule_timeout: timedelta | str = ...,
-    ) -> Callable[
-        [Callable[[TIn, Context], R | Awaitable[R]]],
-        Standalone[TIn, R],
-    ]: ...
+    ) -> Callable[[Callable[[TIn, Context], R | Awaitable[R]]], Standalone[TIn, R]]: ...
     def durable_task[
         TIn: pydantic.BaseModel,
         R: pydantic.BaseModel | Mapping[str, object] | None,

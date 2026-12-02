@@ -7,11 +7,7 @@ import typing
 import numpy as np
 
 from .audio_utils import AudioInput
-from .image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
+from .image_utils import ChannelDimension, ImageInput, PILImageResampling
 from .tokenization_utils_base import (
     PaddingStrategy,
     PreTokenizedInput,
@@ -241,11 +237,7 @@ class ProcessorMixin(PushToHubMixin):
     ):  # -> tuple[dict[Any, Any], dict[Any, Any]]:
         ...
     @deprecate_kwarg("video_fps", version="4.58", new_name="fps")
-    @deprecate_kwarg(
-        "video_load_backend",
-        version="4.59",
-        additional_message=...,
-    )
+    @deprecate_kwarg("video_load_backend", version="4.59", additional_message=...)
     def apply_chat_template(
         self,
         conversation: list[dict[str, str]] | list[list[dict[str, str]]],

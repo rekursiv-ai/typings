@@ -10,11 +10,7 @@ from .configuration_owlv2 import Owlv2Config, Owlv2TextConfig, Owlv2VisionConfig
 from ...modeling_layers import GradientCheckpointingLayer
 from ...modeling_outputs import BaseModelOutput, BaseModelOutputWithPooling
 from ...modeling_utils import PreTrainedModel
-from ...utils import (
-    ModelOutput,
-    auto_docstring,
-    filter_out_non_signature_kwargs,
-)
+from ...utils import ModelOutput, auto_docstring, filter_out_non_signature_kwargs
 
 """PyTorch OWLv2 model."""
 logger = ...

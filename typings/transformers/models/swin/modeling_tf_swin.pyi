@@ -328,10 +328,7 @@ class TFSwinMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SWIN_START_DOCSTRING,
-)
+@add_start_docstrings(..., SWIN_START_DOCSTRING)
 class TFSwinModel(TFSwinPreTrainedModel):
     def __init__(
         self,
@@ -372,10 +369,7 @@ class TFSwinDecoder(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SWIN_START_DOCSTRING,
-)
+@add_start_docstrings(..., SWIN_START_DOCSTRING)
 class TFSwinForMaskedImageModeling(TFSwinPreTrainedModel):
     def __init__(self, config: SwinConfig) -> None: ...
     @add_start_docstrings_to_model_forward(SWIN_INPUTS_DOCSTRING)
@@ -397,10 +391,7 @@ class TFSwinForMaskedImageModeling(TFSwinPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SWIN_START_DOCSTRING,
-)
+@add_start_docstrings(..., SWIN_START_DOCSTRING)
 class TFSwinForImageClassification(TFSwinPreTrainedModel, TFSequenceClassificationLoss):
     def __init__(self, config: SwinConfig) -> None: ...
     @add_start_docstrings_to_model_forward(SWIN_INPUTS_DOCSTRING)

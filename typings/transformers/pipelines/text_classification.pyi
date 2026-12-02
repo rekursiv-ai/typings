@@ -1,10 +1,7 @@
 from typing import Any
 
 from .base import GenericTensor, Pipeline, build_pipeline_init_args
-from ..utils import (
-    ExplicitEnum,
-    add_end_docstrings,
-)
+from ..utils import ExplicitEnum, add_end_docstrings
 
 def sigmoid(_outputs):  # -> Any:
     ...
@@ -16,10 +13,7 @@ class ClassificationFunction(ExplicitEnum):
     SOFTMAX = ...
     NONE = ...
 
-@add_end_docstrings(
-    build_pipeline_init_args(has_tokenizer=True),
-    ...,
-)
+@add_end_docstrings(build_pipeline_init_args(has_tokenizer=True), ...)
 class TextClassificationPipeline(Pipeline):
     _load_processor = ...
     _load_image_processor = ...

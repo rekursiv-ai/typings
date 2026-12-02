@@ -302,11 +302,7 @@ class PreTrainedTokenizerBase(_SpecialTokensMixin, PushToHubMixin):
         add_special_tokens: bool = ...,
         **kwargs,
     ) -> list[str]: ...
-    @add_end_docstrings(
-        ENCODE_KWARGS_DOCSTRING,
-        ...,
-        ...,
-    )
+    @add_end_docstrings(ENCODE_KWARGS_DOCSTRING, ..., ...)
     def encode(
         self,
         text: TextInput | PreTokenizedInput | EncodedInput,

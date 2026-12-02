@@ -255,10 +255,7 @@ class FlaxMBartPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class FlaxMBartModel(FlaxMBartPreTrainedModel):
     config: MBartConfig
     dtype: jnp.dtype = ...
@@ -284,10 +281,7 @@ class FlaxMBartForConditionalGenerationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxSeq2SeqLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class FlaxMBartForConditionalGeneration(FlaxMBartPreTrainedModel):
     dtype: jnp.dtype = ...
     @add_start_docstrings(MBART_DECODE_INPUTS_DOCSTRING)
@@ -346,10 +340,7 @@ class FlaxMBartForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any | ndarray, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxSeq2SeqSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class FlaxMBartForSequenceClassification(FlaxMBartPreTrainedModel):
     dtype = jnp.float32
 
@@ -374,10 +365,7 @@ class FlaxMBartForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxSeq2SeqQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class FlaxMBartForQuestionAnswering(FlaxMBartPreTrainedModel):
     dtype = jnp.float32
 

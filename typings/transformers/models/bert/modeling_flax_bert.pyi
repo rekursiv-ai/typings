@@ -278,10 +278,7 @@ class FlaxBertModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxBaseModelOutputWithPoolingAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertModel(FlaxBertPreTrainedModel): ...
 
 class FlaxBertForPreTrainingModule(nn.Module):
@@ -304,10 +301,7 @@ class FlaxBertForPreTrainingModule(nn.Module):
     ):  # -> tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxBertForPreTrainingOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForPreTraining(FlaxBertPreTrainedModel): ...
 
 FLAX_BERT_FOR_PRETRAINING_DOCSTRING = ...
@@ -358,10 +352,7 @@ class FlaxBertForNextSentencePredictionModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxNextSentencePredictorOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForNextSentencePrediction(FlaxBertPreTrainedModel): ...
 
 FLAX_BERT_FOR_NEXT_SENT_PRED_DOCSTRING = ...
@@ -386,10 +377,7 @@ class FlaxBertForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForSequenceClassification(FlaxBertPreTrainedModel): ...
 
 class FlaxBertForMultipleChoiceModule(nn.Module):
@@ -412,10 +400,7 @@ class FlaxBertForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForMultipleChoice(FlaxBertPreTrainedModel): ...
 
 class FlaxBertForTokenClassificationModule(nn.Module):
@@ -438,10 +423,7 @@ class FlaxBertForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForTokenClassification(FlaxBertPreTrainedModel): ...
 
 class FlaxBertForQuestionAnsweringModule(nn.Module):
@@ -464,10 +446,7 @@ class FlaxBertForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Array, Array, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForQuestionAnswering(FlaxBertPreTrainedModel): ...
 
 class FlaxBertForCausalLMModule(nn.Module):
@@ -493,10 +472,7 @@ class FlaxBertForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class FlaxBertForCausalLM(FlaxBertPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

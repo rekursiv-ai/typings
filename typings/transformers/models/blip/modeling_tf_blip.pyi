@@ -225,10 +225,7 @@ class TFBlipModel(TFBlipPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLIP_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLIP_START_DOCSTRING)
 class TFBlipForConditionalGeneration(TFBlipPreTrainedModel):
     config_class = BlipConfig
     _keys_to_ignore_on_load_missing = ...
@@ -262,10 +259,7 @@ class TFBlipForConditionalGeneration(TFBlipPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLIP_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLIP_START_DOCSTRING)
 class TFBlipForQuestionAnswering(TFBlipPreTrainedModel):
     config_class = BlipConfig
     _keys_to_ignore_on_load_missing = ...
@@ -300,10 +294,7 @@ class TFBlipForQuestionAnswering(TFBlipPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLIP_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLIP_START_DOCSTRING)
 class TFBlipForImageTextRetrieval(TFBlipPreTrainedModel):
     config_class = BlipConfig
     def __init__(self, config: BlipConfig, *args, **kwargs) -> None: ...

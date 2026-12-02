@@ -113,10 +113,7 @@ class ErnieMPreTrainedModel(PreTrainedModel):
 ERNIE_M_START_DOCSTRING = ...
 ERNIE_M_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMModel(ErnieMPreTrainedModel):
     def __init__(self, config, add_pooling_layer=...) -> None: ...
     def get_input_embeddings(self):  # -> Embedding:
@@ -146,10 +143,7 @@ class ErnieMModel(ErnieMPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.FloatTensor] | BaseModelOutputWithPoolingAndCrossAttentions: ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMForSequenceClassification(ErnieMPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -176,10 +170,7 @@ class ErnieMForSequenceClassification(ErnieMPreTrainedModel):
         labels: torch.Tensor | None = ...,
     ) -> tuple[torch.FloatTensor] | SequenceClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMForMultipleChoice(ErnieMPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -203,10 +194,7 @@ class ErnieMForMultipleChoice(ErnieMPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.FloatTensor] | MultipleChoiceModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMForTokenClassification(ErnieMPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -232,10 +220,7 @@ class ErnieMForTokenClassification(ErnieMPreTrainedModel):
         labels: torch.Tensor | None = ...,
     ) -> tuple[torch.FloatTensor] | TokenClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMForQuestionAnswering(ErnieMPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -261,10 +246,7 @@ class ErnieMForQuestionAnswering(ErnieMPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.FloatTensor] | QuestionAnsweringModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    ERNIE_M_START_DOCSTRING,
-)
+@add_start_docstrings(..., ERNIE_M_START_DOCSTRING)
 class ErnieMForInformationExtraction(ErnieMPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(

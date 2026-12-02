@@ -270,10 +270,7 @@ class TFMobileBertForPreTrainingOutput(ModelOutput):
 MOBILEBERT_START_DOCSTRING = ...
 MOBILEBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertModel(TFMobileBertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -301,10 +298,7 @@ class TFMobileBertModel(TFMobileBertPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForPreTraining(
     TFMobileBertPreTrainedModel,
     TFMobileBertPreTrainingLoss,
@@ -344,10 +338,7 @@ class TFMobileBertForPreTraining(
     ):  # -> tuple[Literal['cls.predictions.decoder.weight'], Literal['mobilebert.embeddings.word_embeddings.weight']] | tuple[Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForMaskedLM(
     TFMobileBertPreTrainedModel,
     TFMaskedLanguageModelingLoss,
@@ -396,10 +387,7 @@ class TFMobileBertOnlyNSPHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForNextSentencePrediction(
     TFMobileBertPreTrainedModel,
     TFNextSentencePredictionLoss,
@@ -431,10 +419,7 @@ class TFMobileBertForNextSentencePrediction(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForSequenceClassification(
     TFMobileBertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -470,10 +455,7 @@ class TFMobileBertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForQuestionAnswering(
     TFMobileBertPreTrainedModel,
     TFQuestionAnsweringLoss,
@@ -511,10 +493,7 @@ class TFMobileBertForQuestionAnswering(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForMultipleChoice(TFMobileBertPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -545,10 +524,7 @@ class TFMobileBertForMultipleChoice(TFMobileBertPreTrainedModel, TFMultipleChoic
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEBERT_START_DOCSTRING)
 class TFMobileBertForTokenClassification(
     TFMobileBertPreTrainedModel,
     TFTokenClassificationLoss,

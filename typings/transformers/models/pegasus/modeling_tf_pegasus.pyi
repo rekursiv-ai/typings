@@ -202,10 +202,7 @@ class TFPegasusMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    PEGASUS_START_DOCSTRING,
-)
+@add_start_docstrings(..., PEGASUS_START_DOCSTRING)
 class TFPegasusModel(TFPegasusPreTrainedModel):
     def __init__(self, config: PegasusConfig, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFPegasusEncoder:
@@ -251,10 +248,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    PEGASUS_START_DOCSTRING,
-)
+@add_start_docstrings(..., PEGASUS_START_DOCSTRING)
 class TFPegasusForConditionalGeneration(
     TFPegasusPreTrainedModel,
     TFCausalLanguageModelingLoss,

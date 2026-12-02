@@ -3,10 +3,7 @@ from argparse import ArgumentParser
 from collections import abc, deque
 from collections.abc import Iterator, Mapping, Sequence
 from enum import Enum
-from typing import (
-    Any,
-    Literal,
-)
+from typing import Any, Literal
 
 from argdantic.parsing.actions import Action
 

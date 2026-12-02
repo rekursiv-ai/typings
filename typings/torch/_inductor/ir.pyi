@@ -1,15 +1,6 @@
 from collections.abc import Callable, Container, Generator, Iterable, Iterator, Sequence
 from enum import Enum
-from typing import (
-    Any,
-    ClassVar,
-    Literal,
-    Never,
-    Self,
-    TypeVar,
-    overload,
-    override,
-)
+from typing import Any, ClassVar, Literal, Never, Self, TypeVar, overload, override
 from typing_extensions import ParamSpec, TypeIs
 
 import contextlib

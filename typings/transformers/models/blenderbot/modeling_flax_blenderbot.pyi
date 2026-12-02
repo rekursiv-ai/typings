@@ -248,10 +248,7 @@ class FlaxBlenderbotPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    BLENDERBOT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLENDERBOT_START_DOCSTRING)
 class FlaxBlenderbotModel(FlaxBlenderbotPreTrainedModel):
     config: BlenderbotConfig
     dtype: jnp.dtype = ...
@@ -277,10 +274,7 @@ class FlaxBlenderbotForConditionalGenerationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxSeq2SeqLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLENDERBOT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLENDERBOT_START_DOCSTRING)
 class FlaxBlenderbotForConditionalGeneration(FlaxBlenderbotPreTrainedModel):
     dtype: jnp.dtype = ...
     @add_start_docstrings(BLENDERBOT_DECODE_INPUTS_DOCSTRING)

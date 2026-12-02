@@ -185,10 +185,7 @@ class TFDeiTPreTrainedModel(TFPreTrainedModel):
 DEIT_START_DOCSTRING = ...
 DEIT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    DEIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEIT_START_DOCSTRING)
 class TFDeiTModel(TFDeiTPreTrainedModel):
     def __init__(
         self,
@@ -236,10 +233,7 @@ class TFDeitDecoder(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEIT_START_DOCSTRING)
 class TFDeiTForMaskedImageModeling(TFDeiTPreTrainedModel):
     def __init__(self, config: DeiTConfig) -> None: ...
     @unpack_inputs
@@ -262,10 +256,7 @@ class TFDeiTForMaskedImageModeling(TFDeiTPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEIT_START_DOCSTRING)
 class TFDeiTForImageClassification(TFDeiTPreTrainedModel, TFSequenceClassificationLoss):
     def __init__(self, config: DeiTConfig) -> None: ...
     @unpack_inputs
@@ -288,10 +279,7 @@ class TFDeiTForImageClassification(TFDeiTPreTrainedModel, TFSequenceClassificati
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEIT_START_DOCSTRING)
 class TFDeiTForImageClassificationWithTeacher(TFDeiTPreTrainedModel):
     def __init__(self, config: DeiTConfig) -> None: ...
     @unpack_inputs

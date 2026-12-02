@@ -2,14 +2,7 @@ from collections.abc import Callable, Iterator, Mapping, Sequence
 from contextlib import _GeneratorContextManager, contextmanager
 from dataclasses import dataclass
 from enum import Enum
-from typing import (
-    Any,
-    Generic,
-    NamedTuple,
-    NoReturn,
-    TypeGuard,
-    TypeVar,
-)
+from typing import Any, Generic, NamedTuple, NoReturn, TypeGuard, TypeVar
 from typing_extensions import ParamSpec, deprecated
 
 import abc

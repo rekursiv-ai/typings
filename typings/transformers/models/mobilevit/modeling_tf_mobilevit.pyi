@@ -213,10 +213,7 @@ class TFMobileViTPreTrainedModel(TFPreTrainedModel):
 MOBILEVIT_START_DOCSTRING = ...
 MOBILEVIT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEVIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEVIT_START_DOCSTRING)
 class TFMobileViTModel(TFMobileViTPreTrainedModel):
     def __init__(
         self,
@@ -244,10 +241,7 @@ class TFMobileViTModel(TFMobileViTPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEVIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEVIT_START_DOCSTRING)
 class TFMobileViTForImageClassification(
     TFMobileViTPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -296,10 +290,7 @@ class TFMobileViTDeepLabV3(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MOBILEVIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MOBILEVIT_START_DOCSTRING)
 class TFMobileViTForSemanticSegmentation(TFMobileViTPreTrainedModel):
     def __init__(self, config: MobileViTConfig, **kwargs) -> None: ...
     def hf_compute_loss(self, logits, labels): ...

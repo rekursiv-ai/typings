@@ -240,10 +240,7 @@ class TFLEDMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LED_START_DOCSTRING,
-)
+@add_start_docstrings(..., LED_START_DOCSTRING)
 class TFLEDModel(TFLEDPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFLEDEncoder:
@@ -288,10 +285,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    LED_START_DOCSTRING,
-)
+@add_start_docstrings(..., LED_START_DOCSTRING)
 class TFLEDForConditionalGeneration(TFLEDPreTrainedModel):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...

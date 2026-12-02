@@ -16,11 +16,7 @@ from .image_utils import (
     pil_torch_interpolation_mapping,
 )
 from .processing_utils import Unpack
-from .utils import (
-    TensorType,
-    auto_docstring,
-    is_torchvision_available,
-)
+from .utils import TensorType, auto_docstring, is_torchvision_available
 
 if is_torchvision_available(): ...
 else:

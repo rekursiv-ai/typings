@@ -150,10 +150,7 @@ class TFWhisperDecoder(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    WHISPER_START_DOCSTRING,
-)
+@add_start_docstrings(..., WHISPER_START_DOCSTRING)
 @keras_serializable
 class TFWhisperMainLayer(keras.layers.Layer):
     config_class = WhisperConfig
@@ -191,10 +188,7 @@ class TFWhisperMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    WHISPER_START_DOCSTRING,
-)
+@add_start_docstrings(..., WHISPER_START_DOCSTRING)
 class TFWhisperModel(TFWhisperPreTrainedModel):
     def __init__(self, config: WhisperConfig, **kwargs) -> None: ...
     def get_input_embeddings(self): ...
@@ -237,10 +231,7 @@ class TFWhisperModel(TFWhisperPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    WHISPER_START_DOCSTRING,
-)
+@add_start_docstrings(..., WHISPER_START_DOCSTRING)
 class TFWhisperForConditionalGeneration(
     TFWhisperPreTrainedModel,
     TFCausalLanguageModelingLoss,

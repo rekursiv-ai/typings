@@ -116,10 +116,7 @@ class OpenLlamaDecoderLayer(GradientCheckpointingLayer):
 
 OPEN_LLAMA_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    OPEN_LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPEN_LLAMA_START_DOCSTRING)
 class OpenLlamaPreTrainedModel(PreTrainedModel):
     config: OpenLlamaConfig
     base_model_prefix = ...
@@ -128,10 +125,7 @@ class OpenLlamaPreTrainedModel(PreTrainedModel):
 
 OPEN_LLAMA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    OPEN_LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPEN_LLAMA_START_DOCSTRING)
 class OpenLlamaModel(OpenLlamaPreTrainedModel):
     def __init__(self, config: OpenLlamaConfig) -> None: ...
     @add_start_docstrings_to_model_forward(OPEN_LLAMA_INPUTS_DOCSTRING)
@@ -178,10 +172,7 @@ class OpenLlamaForCausalLM(OpenLlamaPreTrainedModel):
     ):  # -> dict[str, Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPEN_LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPEN_LLAMA_START_DOCSTRING)
 class OpenLlamaForSequenceClassification(OpenLlamaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(OPEN_LLAMA_INPUTS_DOCSTRING)

@@ -243,10 +243,7 @@ class FlaxRobertaPreLayerNormModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxBaseModelOutputWithPoolingAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormModel(FlaxRobertaPreLayerNormPreTrainedModel): ...
 
 class FlaxRobertaPreLayerNormForMaskedLMModule(nn.Module):
@@ -269,10 +266,7 @@ class FlaxRobertaPreLayerNormForMaskedLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxMaskedLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForMaskedLM(FlaxRobertaPreLayerNormPreTrainedModel): ...
 
 class FlaxRobertaPreLayerNormForSequenceClassificationModule(nn.Module):
@@ -295,10 +289,7 @@ class FlaxRobertaPreLayerNormForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForSequenceClassification(
     FlaxRobertaPreLayerNormPreTrainedModel,
 ): ...
@@ -323,10 +314,7 @@ class FlaxRobertaPreLayerNormForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForMultipleChoice(
     FlaxRobertaPreLayerNormPreTrainedModel,
 ): ...
@@ -351,10 +339,7 @@ class FlaxRobertaPreLayerNormForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForTokenClassification(
     FlaxRobertaPreLayerNormPreTrainedModel,
 ): ...
@@ -379,10 +364,7 @@ class FlaxRobertaPreLayerNormForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Array, Array, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForQuestionAnswering(
     FlaxRobertaPreLayerNormPreTrainedModel,
 ): ...
@@ -410,10 +392,7 @@ class FlaxRobertaPreLayerNormForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class FlaxRobertaPreLayerNormForCausalLM(FlaxRobertaPreLayerNormPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

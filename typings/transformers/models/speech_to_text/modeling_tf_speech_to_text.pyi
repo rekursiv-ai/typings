@@ -199,10 +199,7 @@ class TFSpeech2TextMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SPEECH_TO_TEXT_START_DOCSTRING,
-)
+@add_start_docstrings(..., SPEECH_TO_TEXT_START_DOCSTRING)
 class TFSpeech2TextModel(TFSpeech2TextPreTrainedModel):
     def __init__(self, config: Speech2TextConfig, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFSpeech2TextEncoder:
@@ -240,10 +237,7 @@ class TFSpeech2TextModel(TFSpeech2TextPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SPEECH_TO_TEXT_START_DOCSTRING,
-)
+@add_start_docstrings(..., SPEECH_TO_TEXT_START_DOCSTRING)
 class TFSpeech2TextForConditionalGeneration(
     TFSpeech2TextPreTrainedModel,
     TFCausalLanguageModelingLoss,

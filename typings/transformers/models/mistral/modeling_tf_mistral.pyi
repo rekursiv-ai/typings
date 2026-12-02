@@ -114,20 +114,14 @@ class TFMistralMainLayer(keras.layers.Layer):
 
 MISTRAL_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MISTRAL_START_DOCSTRING,
-)
+@add_start_docstrings(..., MISTRAL_START_DOCSTRING)
 class TFMistralPreTrainedModel(TFPreTrainedModel):
     config_class = MistralConfig
     base_model_prefix = ...
 
 MISTRAL_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MISTRAL_START_DOCSTRING,
-)
+@add_start_docstrings(..., MISTRAL_START_DOCSTRING)
 class TFMistralModel(TFMistralPreTrainedModel):
     def __init__(self, config: MistralConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -178,10 +172,7 @@ class TFMistralForCausalLM(TFMistralPreTrainedModel, TFCausalLanguageModelingLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MISTRAL_START_DOCSTRING,
-)
+@add_start_docstrings(..., MISTRAL_START_DOCSTRING)
 class TFMistralForSequenceClassification(
     TFMistralPreTrainedModel,
     TFSequenceClassificationLoss,

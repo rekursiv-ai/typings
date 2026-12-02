@@ -157,10 +157,7 @@ class FlaxDistilBertModule(nn.Module):
     ):  # -> tuple[Any | tuple[()] | tuple[Any, ...], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertModel(FlaxDistilBertPreTrainedModel): ...
 
 class FlaxDistilBertForMaskedLMModule(nn.Module):
@@ -179,10 +176,7 @@ class FlaxDistilBertForMaskedLMModule(nn.Module):
     ):  # -> tuple[Array | Any, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxMaskedLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertForMaskedLM(FlaxDistilBertPreTrainedModel): ...
 
 class FlaxDistilBertForSequenceClassificationModule(nn.Module):
@@ -201,10 +195,7 @@ class FlaxDistilBertForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertForSequenceClassification(FlaxDistilBertPreTrainedModel): ...
 
 class FlaxDistilBertForMultipleChoiceModule(nn.Module):
@@ -223,10 +214,7 @@ class FlaxDistilBertForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertForMultipleChoice(FlaxDistilBertPreTrainedModel): ...
 
 class FlaxDistilBertForTokenClassificationModule(nn.Module):
@@ -245,10 +233,7 @@ class FlaxDistilBertForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertForTokenClassification(FlaxDistilBertPreTrainedModel): ...
 
 class FlaxDistilBertForQuestionAnsweringModule(nn.Module):
@@ -267,10 +252,7 @@ class FlaxDistilBertForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAX_DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAX_DISTILBERT_START_DOCSTRING)
 class FlaxDistilBertForQuestionAnswering(FlaxDistilBertPreTrainedModel): ...
 
 __all__ = [

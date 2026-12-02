@@ -2,9 +2,7 @@ from collections.abc import (
     Callable as Callable,
     Sequence as Sequence,
 )
-from typing import (
-    TYPE_CHECKING as TYPE_CHECKING,
-)
+from typing import TYPE_CHECKING as TYPE_CHECKING
 
 from torch.onnx.ops import (
     _impl as _impl,

@@ -142,10 +142,7 @@ class TransfoXLLMHeadModelOutput(ModelOutput):
 TRANSFO_XL_START_DOCSTRING = ...
 TRANSFO_XL_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TransfoXLModel(TransfoXLPreTrainedModel):
     def __init__(self, config) -> None: ...
     def get_input_embeddings(self):  # -> AdaptiveEmbedding:
@@ -175,10 +172,7 @@ class TransfoXLModel(TransfoXLPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | TransfoXLModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TransfoXLLMHeadModel(TransfoXLPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...
@@ -215,10 +209,7 @@ class TransfoXLLMHeadModel(TransfoXLPreTrainedModel):
     ):  # -> dict[Any, Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TransfoXLForSequenceClassification(TransfoXLPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(TRANSFO_XL_INPUTS_DOCSTRING)

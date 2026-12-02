@@ -242,10 +242,7 @@ class FlaxRobertaModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxBaseModelOutputWithPoolingAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaModel(FlaxRobertaPreTrainedModel): ...
 
 class FlaxRobertaForMaskedLMModule(nn.Module):
@@ -291,10 +288,7 @@ class FlaxRobertaForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaForSequenceClassification(FlaxRobertaPreTrainedModel): ...
 
 class FlaxRobertaForMultipleChoiceModule(nn.Module):
@@ -317,10 +311,7 @@ class FlaxRobertaForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaForMultipleChoice(FlaxRobertaPreTrainedModel): ...
 
 class FlaxRobertaForTokenClassificationModule(nn.Module):
@@ -343,10 +334,7 @@ class FlaxRobertaForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaForTokenClassification(FlaxRobertaPreTrainedModel): ...
 
 class FlaxRobertaForQuestionAnsweringModule(nn.Module):
@@ -369,10 +357,7 @@ class FlaxRobertaForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Array, Array, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaForQuestionAnswering(FlaxRobertaPreTrainedModel): ...
 
 class FlaxRobertaForCausalLMModule(nn.Module):
@@ -398,10 +383,7 @@ class FlaxRobertaForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class FlaxRobertaForCausalLM(FlaxRobertaPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

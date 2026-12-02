@@ -175,10 +175,7 @@ class MegaPreTrainedModel(PreTrainedModel):
 MEGA_START_DOCSTRING = ...
 MEGA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaModel(MegaPreTrainedModel):
     def __init__(self, config: MegaConfig, add_pooling_layer=...) -> None: ...
     def get_input_embeddings(self):  # -> Embedding:
@@ -208,10 +205,7 @@ class MegaModel(MegaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | BaseModelOutputWithPoolingAndCrossAttentions: ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaForCausalLM(MegaPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config: MegaConfig) -> None: ...
@@ -282,10 +276,7 @@ class MegaForMaskedLM(MegaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | MaskedLMOutput: ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaForSequenceClassification(MegaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -308,10 +299,7 @@ class MegaForSequenceClassification(MegaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | SequenceClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaForMultipleChoice(MegaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -334,10 +322,7 @@ class MegaForMultipleChoice(MegaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | MultipleChoiceModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaForTokenClassification(MegaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -365,10 +350,7 @@ class MegaClassificationHead(nn.Module):
     def forward(self, features, **kwargs):  # -> Any:
         ...
 
-@add_start_docstrings(
-    ...,
-    MEGA_START_DOCSTRING,
-)
+@add_start_docstrings(..., MEGA_START_DOCSTRING)
 class MegaForQuestionAnswering(MegaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(

@@ -249,10 +249,7 @@ class FlaxPegasusPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    PEGASUS_START_DOCSTRING,
-)
+@add_start_docstrings(..., PEGASUS_START_DOCSTRING)
 class FlaxPegasusModel(FlaxPegasusPreTrainedModel):
     config: PegasusConfig
     dtype: jnp.dtype = ...
@@ -278,10 +275,7 @@ class FlaxPegasusForConditionalGenerationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxSeq2SeqLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    PEGASUS_START_DOCSTRING,
-)
+@add_start_docstrings(..., PEGASUS_START_DOCSTRING)
 class FlaxPegasusForConditionalGeneration(FlaxPegasusPreTrainedModel):
     dtype: jnp.dtype = ...
     @add_start_docstrings(PEGASUS_DECODE_INPUTS_DOCSTRING)

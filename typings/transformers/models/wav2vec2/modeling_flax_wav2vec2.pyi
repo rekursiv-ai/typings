@@ -235,10 +235,7 @@ class FlaxWav2Vec2Module(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxWav2Vec2BaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    WAV2VEC2_START_DOCSTRING,
-)
+@add_start_docstrings(..., WAV2VEC2_START_DOCSTRING)
 class FlaxWav2Vec2Model(FlaxWav2Vec2PreTrainedModel): ...
 
 FLAX_WAV2VEC2_MODEL_DOCSTRING = ...
@@ -261,10 +258,7 @@ class FlaxWav2Vec2ForCTCModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    WAV2VEC2_START_DOCSTRING,
-)
+@add_start_docstrings(..., WAV2VEC2_START_DOCSTRING)
 class FlaxWav2Vec2ForCTC(FlaxWav2Vec2PreTrainedModel): ...
 
 FLAX_WAV2VEC2_FOR_CTC_DOCSTRING = ...
@@ -288,10 +282,7 @@ class FlaxWav2Vec2ForPreTrainingModule(nn.Module):
     ):  # -> tuple[Any, Any, Array, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxWav2Vec2ForPreTrainingOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    WAV2VEC2_START_DOCSTRING,
-)
+@add_start_docstrings(..., WAV2VEC2_START_DOCSTRING)
 class FlaxWav2Vec2ForPreTraining(FlaxWav2Vec2PreTrainedModel):
     @add_start_docstrings_to_model_forward(WAV2VEC2_INPUTS_DOCSTRING)
     def __call__(

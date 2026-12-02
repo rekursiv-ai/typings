@@ -7,9 +7,7 @@ from typing_extensions import deprecated as deprecated
 
 import contextlib
 
-from torch._C import (
-    _SDPAParams as SDPAParams,
-)
+from torch._C import _SDPAParams as SDPAParams
 
 import torch
 

@@ -1,14 +1,7 @@
 from collections.abc import Callable, Generator, Mapping, MutableMapping, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
-from typing import (
-    Any,
-    Protocol,
-    Self,
-    TypeVar,
-    Unpack,
-    overload,
-)
+from typing import Any, Protocol, Self, TypeVar, Unpack, overload
 from typing_extensions import ParamSpec, TypeVarTuple
 
 import threading

@@ -228,10 +228,7 @@ class FlaxRoFormerModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerModel(FlaxRoFormerPreTrainedModel): ...
 
 class FlaxRoFormerForMaskedLMModule(nn.Module):
@@ -252,10 +249,7 @@ class FlaxRoFormerForMaskedLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxMaskedLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerForMaskedLM(FlaxRoFormerPreTrainedModel): ...
 
 class FlaxRoFormerForSequenceClassificationModule(nn.Module):
@@ -276,10 +270,7 @@ class FlaxRoFormerForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerForSequenceClassification(FlaxRoFormerPreTrainedModel): ...
 
 class FlaxRoFormerForMultipleChoiceModule(nn.Module):
@@ -300,10 +291,7 @@ class FlaxRoFormerForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerForMultipleChoice(FlaxRoFormerPreTrainedModel): ...
 
 class FlaxRoFormerForTokenClassificationModule(nn.Module):
@@ -324,10 +312,7 @@ class FlaxRoFormerForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerForTokenClassification(FlaxRoFormerPreTrainedModel): ...
 
 class FlaxRoFormerForQuestionAnsweringModule(nn.Module):
@@ -348,10 +333,7 @@ class FlaxRoFormerForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any, ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class FlaxRoFormerForQuestionAnswering(FlaxRoFormerPreTrainedModel): ...
 
 __all__ = [

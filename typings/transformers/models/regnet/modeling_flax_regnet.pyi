@@ -212,10 +212,7 @@ class FlaxRegNetModule(nn.Module):
         return_dict: bool = ...,
     ) -> FlaxBaseModelOutputWithPoolingAndNoAttention: ...
 
-@add_start_docstrings(
-    ...,
-    REGNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., REGNET_START_DOCSTRING)
 class FlaxRegNetModel(FlaxRegNetPreTrainedModel): ...
 
 FLAX_VISION_MODEL_DOCSTRING = ...
@@ -241,10 +238,7 @@ class FlaxRegNetForImageClassificationModule(nn.Module):
     ):  # -> FlaxImageClassifierOutputWithNoAttention:
         ...
 
-@add_start_docstrings(
-    ...,
-    REGNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., REGNET_START_DOCSTRING)
 class FlaxRegNetForImageClassification(FlaxRegNetPreTrainedModel): ...
 
 FLAX_VISION_CLASSIF_DOCSTRING = ...

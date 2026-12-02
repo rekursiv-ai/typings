@@ -1,11 +1,7 @@
 import numpy as np
 
 from ...image_processing_utils import BaseImageProcessor, BatchFeature
-from ...image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
+from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
 from ...modeling_outputs import DepthEstimatorOutput
 from ...utils import TensorType, filter_out_non_signature_kwargs
 

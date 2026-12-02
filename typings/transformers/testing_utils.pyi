@@ -14,11 +14,7 @@ from pytest import (  # noqa: PT013 -- not a real test module; mirrors upstream 
 )
 from transformers import Trainer
 
-from .utils import (
-    is_flax_available,
-    is_pytest_available,
-    is_torch_available,
-)
+from .utils import is_flax_available, is_pytest_available, is_torch_available
 
 if is_pytest_available(): ...
 else:

@@ -3,11 +3,7 @@ from functools import lru_cache
 import numpy as np
 
 from ...image_processing_utils import BaseImageProcessor
-from ...image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
+from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
 from ...utils import TensorType
 
 logger = ...

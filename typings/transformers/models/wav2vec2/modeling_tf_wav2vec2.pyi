@@ -248,10 +248,7 @@ class TFWav2Vec2PreTrainedModel(TFPreTrainedModel):
 WAV2VEC2_START_DOCSTRING = ...
 WAV2VEC2_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    WAV2VEC2_START_DOCSTRING,
-)
+@add_start_docstrings(..., WAV2VEC2_START_DOCSTRING)
 class TFWav2Vec2Model(TFWav2Vec2PreTrainedModel):
     def __init__(self, config: Wav2Vec2Config, *inputs, **kwargs) -> None: ...
     @add_start_docstrings_to_model_forward(WAV2VEC2_INPUTS_DOCSTRING)
@@ -276,10 +273,7 @@ class TFWav2Vec2Model(TFWav2Vec2PreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    WAV2VEC2_START_DOCSTRING,
-)
+@add_start_docstrings(..., WAV2VEC2_START_DOCSTRING)
 class TFWav2Vec2ForCTC(TFWav2Vec2PreTrainedModel):
     def __init__(self, config: Wav2Vec2Config, *inputs, **kwargs) -> None: ...
     def freeze_feature_extractor(self):  # -> None:

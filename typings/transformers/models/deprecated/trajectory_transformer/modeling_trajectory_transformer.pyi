@@ -69,10 +69,7 @@ class Block(GradientCheckpointingLayer):
     ):  # -> Any:
         ...
 
-@add_start_docstrings(
-    ...,
-    TRAJECTORY_TRANSFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRAJECTORY_TRANSFORMER_START_DOCSTRING)
 class TrajectoryTransformerModel(TrajectoryTransformerPreTrainedModel):
     def __init__(self, config) -> None: ...
     def get_block_size(self): ...

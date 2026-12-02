@@ -160,10 +160,7 @@ class ViTHybridPreTrainedModel(PreTrainedModel):
 VIT_START_DOCSTRING = ...
 VIT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class ViTHybridModel(ViTHybridPreTrainedModel):
     def __init__(
         self,
@@ -196,10 +193,7 @@ class ViTHybridPooler(nn.Module):
     def forward(self, hidden_states):  # -> Any:
         ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class ViTHybridForImageClassification(ViTHybridPreTrainedModel):
     def __init__(self, config: ViTHybridConfig) -> None: ...
     @add_start_docstrings_to_model_forward(VIT_INPUTS_DOCSTRING)

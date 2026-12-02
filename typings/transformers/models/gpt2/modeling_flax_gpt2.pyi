@@ -144,10 +144,7 @@ class FlaxGPT2Module(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | FlaxBaseModelOutputWithPastAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class FlaxGPT2Model(FlaxGPT2PreTrainedModel): ...
 
 class FlaxGPT2LMHeadModule(nn.Module):
@@ -170,10 +167,7 @@ class FlaxGPT2LMHeadModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class FlaxGPT2LMHeadModel(FlaxGPT2PreTrainedModel):
     def prepare_inputs_for_generation(
         self,

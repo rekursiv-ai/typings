@@ -18,10 +18,7 @@ class RetriBertPreTrainedModel(PreTrainedModel):
 
 RETRIBERT_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    RETRIBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., RETRIBERT_START_DOCSTRING)
 class RetriBertModel(RetriBertPreTrainedModel):
     def __init__(self, config: RetriBertConfig) -> None: ...
     def embed_sentences_checkpointed(

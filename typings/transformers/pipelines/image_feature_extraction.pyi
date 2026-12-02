@@ -5,10 +5,7 @@ from PIL import Image
 from .base import GenericTensor, Pipeline, build_pipeline_init_args
 from ..utils import add_end_docstrings
 
-@add_end_docstrings(
-    build_pipeline_init_args(has_image_processor=True),
-    ...,
-)
+@add_end_docstrings(build_pipeline_init_args(has_image_processor=True), ...)
 class ImageFeatureExtractionPipeline(Pipeline):
     _load_processor = ...
     _load_image_processor = ...

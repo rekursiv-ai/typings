@@ -1,7 +1,4 @@
-from typing import (
-    Literal,
-    TypeVar,
-)
+from typing import Literal, TypeVar
 from typing_extensions import ParamSpec
 
 from torch import Tensor
@@ -132,6 +129,4 @@ kaiming_normal = ...
 orthogonal = ...
 sparse = ...
 
-def _calculate_fan_in_and_fan_out(
-    tensor: Tensor,
-) -> tuple[int, int]: ...
+def _calculate_fan_in_and_fan_out(tensor: Tensor) -> tuple[int, int]: ...

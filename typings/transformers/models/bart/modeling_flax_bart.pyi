@@ -256,10 +256,7 @@ class FlaxBartPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class FlaxBartModel(FlaxBartPreTrainedModel):
     config: BartConfig
     dtype: jnp.dtype = ...
@@ -285,10 +282,7 @@ class FlaxBartForConditionalGenerationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | ndarray | tuple[Any | ndarray | None, ...] | tuple[()] | tuple[ndarray | None, ...], ...]] | FlaxSeq2SeqLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class FlaxBartForConditionalGeneration(FlaxBartPreTrainedModel):
     dtype: jnp.dtype = ...
     @add_start_docstrings(BART_DECODE_INPUTS_DOCSTRING)
@@ -347,10 +341,7 @@ class FlaxBartForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any | ndarray, *tuple[Any | ndarray | tuple[Any | ndarray | None, ...] | tuple[()] | tuple[ndarray | None, ...], ...]] | FlaxSeq2SeqSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class FlaxBartForSequenceClassification(FlaxBartPreTrainedModel):
     dtype = jnp.float32
 
@@ -375,10 +366,7 @@ class FlaxBartForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | ndarray | tuple[Any | ndarray | None, ...] | tuple[()] | tuple[ndarray | None, ...], ...]] | FlaxSeq2SeqQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class FlaxBartForQuestionAnswering(FlaxBartPreTrainedModel):
     dtype = jnp.float32
 
@@ -451,10 +439,7 @@ class FlaxBartForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | ndarray | tuple[Any | ndarray | None, ...] | tuple[()] | tuple[ndarray | None, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class FlaxBartForCausalLM(FlaxBartDecoderPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

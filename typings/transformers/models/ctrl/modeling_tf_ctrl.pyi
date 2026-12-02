@@ -129,10 +129,7 @@ class TFCTRLPreTrainedModel(TFPreTrainedModel):
 CTRL_START_DOCSTRING = ...
 CTRL_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    CTRL_START_DOCSTRING,
-)
+@add_start_docstrings(..., CTRL_START_DOCSTRING)
 class TFCTRLModel(TFCTRLPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -166,10 +163,7 @@ class TFCTRLBiasLayer(keras.layers.Layer):
         ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    CTRL_START_DOCSTRING,
-)
+@add_start_docstrings(..., CTRL_START_DOCSTRING)
 class TFCTRLLMHeadModel(TFCTRLPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_output_embeddings(self): ...
@@ -213,10 +207,7 @@ class TFCTRLLMHeadModel(TFCTRLPreTrainedModel, TFCausalLanguageModelingLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CTRL_START_DOCSTRING,
-)
+@add_start_docstrings(..., CTRL_START_DOCSTRING)
 class TFCTRLForSequenceClassification(
     TFCTRLPreTrainedModel,
     TFSequenceClassificationLoss,

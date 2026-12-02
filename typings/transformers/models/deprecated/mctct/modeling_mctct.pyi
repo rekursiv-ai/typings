@@ -121,10 +121,7 @@ class MCTCTEncoder(MCTCTPreTrainedModel):
     ) -> tuple | BaseModelOutput: ...
     def __call__(self, *args: Any, **kwargs: Any) -> tuple | BaseModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    MCTCT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MCTCT_START_DOCSTRING)
 class MCTCTModel(MCTCTPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -147,10 +144,7 @@ class MCTCTModel(MCTCTPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | BaseModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    MCTCT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MCTCT_START_DOCSTRING)
 class MCTCTForCTC(MCTCTPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(MCTCT_INPUTS_DOCSTRING)

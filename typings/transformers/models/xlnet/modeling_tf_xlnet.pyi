@@ -196,10 +196,7 @@ class TFXLNetForQuestionAnsweringSimpleOutput(ModelOutput):
 XLNET_START_DOCSTRING = ...
 XLNET_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetModel(TFXLNetPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -231,10 +228,7 @@ class TFXLNetModel(TFXLNetPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetLMHeadModel(TFXLNetPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_lm_head(self):  # -> TFXLNetLMHead:
@@ -277,10 +271,7 @@ class TFXLNetLMHeadModel(TFXLNetPreTrainedModel, TFCausalLanguageModelingLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetForSequenceClassification(
     TFXLNetPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -316,10 +307,7 @@ class TFXLNetForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetForMultipleChoice(TFXLNetPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -352,10 +340,7 @@ class TFXLNetForMultipleChoice(TFXLNetPreTrainedModel, TFMultipleChoiceLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetForTokenClassification(TFXLNetPreTrainedModel, TFTokenClassificationLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -388,10 +373,7 @@ class TFXLNetForTokenClassification(TFXLNetPreTrainedModel, TFTokenClassificatio
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLNET_START_DOCSTRING)
 class TFXLNetForQuestionAnsweringSimple(
     TFXLNetPreTrainedModel,
     TFQuestionAnsweringLoss,

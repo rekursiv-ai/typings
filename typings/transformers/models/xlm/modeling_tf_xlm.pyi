@@ -109,10 +109,7 @@ class TFXLMWithLMHeadModelOutput(ModelOutput):
 XLM_START_DOCSTRING = ...
 XLM_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMModel(TFXLMPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -157,10 +154,7 @@ class TFXLMPredLayer(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMWithLMHeadModel(TFXLMPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_lm_head(self):  # -> TFXLMPredLayer:
@@ -200,10 +194,7 @@ class TFXLMWithLMHeadModel(TFXLMPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMForSequenceClassification(
     TFXLMPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -238,10 +229,7 @@ class TFXLMForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMForMultipleChoice(TFXLMPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @property
@@ -276,10 +264,7 @@ class TFXLMForMultipleChoice(TFXLMPreTrainedModel, TFMultipleChoiceLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMForTokenClassification(TFXLMPreTrainedModel, TFTokenClassificationLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -311,10 +296,7 @@ class TFXLMForTokenClassification(TFXLMPreTrainedModel, TFTokenClassificationLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_START_DOCSTRING)
 class TFXLMForQuestionAnsweringSimple(TFXLMPreTrainedModel, TFQuestionAnsweringLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs

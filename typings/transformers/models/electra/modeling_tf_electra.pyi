@@ -218,10 +218,7 @@ class TFElectraForPreTrainingOutput(ModelOutput):
 ELECTRA_START_DOCSTRING = ...
 ELECTRA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraModel(TFElectraPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -253,10 +250,7 @@ class TFElectraModel(TFElectraPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForPreTraining(TFElectraPreTrainedModel):
     def __init__(self, config, **kwargs) -> None: ...
     @unpack_inputs
@@ -297,10 +291,7 @@ class TFElectraMaskedLMHead(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForMaskedLM(TFElectraPreTrainedModel, TFMaskedLanguageModelingLoss):
     def __init__(self, config, **kwargs) -> None: ...
     def get_lm_head(self):  # -> TFElectraMaskedLMHead:
@@ -341,10 +332,7 @@ class TFElectraClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForSequenceClassification(
     TFElectraPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -378,10 +366,7 @@ class TFElectraForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForMultipleChoice(TFElectraPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -410,10 +395,7 @@ class TFElectraForMultipleChoice(TFElectraPreTrainedModel, TFMultipleChoiceLoss)
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForTokenClassification(
     TFElectraPreTrainedModel,
     TFTokenClassificationLoss,
@@ -447,10 +429,7 @@ class TFElectraForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class TFElectraForQuestionAnswering(TFElectraPreTrainedModel, TFQuestionAnsweringLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs

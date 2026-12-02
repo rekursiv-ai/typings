@@ -166,10 +166,7 @@ class TFEsmPreTrainedModel(TFPreTrainedModel):
 ESM_START_DOCSTRING = ...
 ESM_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ESM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ESM_START_DOCSTRING)
 class TFEsmMainLayer(keras.layers.Layer):
     _keys_to_ignore_on_load_missing = ...
     def __init__(self, config, add_pooling_layer=..., name=..., **kwargs) -> None: ...
@@ -196,10 +193,7 @@ class TFEsmMainLayer(keras.layers.Layer):
     ) -> TFBaseModelOutputWithPoolingAndCrossAttentions | tuple[tf.Tensor]: ...
     def predict_contacts(self, tokens, attention_mask): ...
 
-@add_start_docstrings(
-    ...,
-    ESM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ESM_START_DOCSTRING)
 class TFEsmModel(TFEsmPreTrainedModel):
     def __init__(
         self,
@@ -288,10 +282,7 @@ class TFEsmLMHead(keras.layers.Layer):
         ...
     def call(self, features): ...
 
-@add_start_docstrings(
-    ...,
-    ESM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ESM_START_DOCSTRING)
 class TFEsmForSequenceClassification(
     TFEsmPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -323,10 +314,7 @@ class TFEsmForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ESM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ESM_START_DOCSTRING)
 class TFEsmForTokenClassification(TFEsmPreTrainedModel, TFTokenClassificationLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...

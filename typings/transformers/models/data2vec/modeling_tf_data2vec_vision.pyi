@@ -210,10 +210,7 @@ class TFData2VecVisionPreTrainedModel(TFPreTrainedModel):
 DATA2VEC_VISION_START_DOCSTRING = ...
 DATA2VEC_VISION_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    DATA2VEC_VISION_START_DOCSTRING,
-)
+@add_start_docstrings(..., DATA2VEC_VISION_START_DOCSTRING)
 class TFData2VecVisionModel(TFData2VecVisionPreTrainedModel):
     def __init__(
         self,
@@ -245,10 +242,7 @@ class TFData2VecVisionModel(TFData2VecVisionPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DATA2VEC_VISION_START_DOCSTRING,
-)
+@add_start_docstrings(..., DATA2VEC_VISION_START_DOCSTRING)
 class TFData2VecVisionForImageClassification(
     TFData2VecVisionPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -332,10 +326,7 @@ class TFData2VecVisionFCNHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DATA2VEC_VISION_START_DOCSTRING,
-)
+@add_start_docstrings(..., DATA2VEC_VISION_START_DOCSTRING)
 class TFData2VecVisionForSemanticSegmentation(TFData2VecVisionPreTrainedModel):
     def __init__(self, config: Data2VecVisionConfig, *inputs, **kwargs) -> None: ...
     def compute_loss(self, logits, auxiliary_logits, labels): ...

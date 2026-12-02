@@ -201,10 +201,7 @@ class XLMProphetNetDecoderLayer(GradientCheckpointingLayer):
     ):  # -> tuple[Any | None, ...] | tuple[Any, ...] | tuple[Any, Any, Any, Any | None] | tuple[Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_PROPHETNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_PROPHETNET_START_DOCSTRING)
 class XLMProphetNetEncoder(XLMProphetNetPreTrainedModel):
     def __init__(
         self,
@@ -231,10 +228,7 @@ class XLMProphetNetEncoder(XLMProphetNetPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | BaseModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    XLM_PROPHETNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_PROPHETNET_START_DOCSTRING)
 class XLMProphetNetDecoder(XLMProphetNetPreTrainedModel):
     def __init__(
         self,
@@ -273,10 +267,7 @@ class XLMProphetNetDecoder(XLMProphetNetPreTrainedModel):
     def prepare_attention_mask(self, hidden_states, attention_mask): ...
     def prepare_predict_attention_mask(self, hidden_states, attention_mask): ...
 
-@add_start_docstrings(
-    ...,
-    XLM_PROPHETNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_PROPHETNET_START_DOCSTRING)
 class XLMProphetNetModel(XLMProphetNetPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config: XLMProphetNetConfig) -> None: ...
@@ -310,10 +301,7 @@ class XLMProphetNetModel(XLMProphetNetPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | XLMProphetNetSeq2SeqModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    XLM_PROPHETNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_PROPHETNET_START_DOCSTRING)
 class XLMProphetNetForConditionalGeneration(XLMProphetNetPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config: XLMProphetNetConfig) -> None: ...
@@ -363,10 +351,7 @@ class XLMProphetNetForConditionalGeneration(XLMProphetNetPreTrainedModel):
     def get_decoder(self):  # -> XLMProphetNetDecoder:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_PROPHETNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_PROPHETNET_START_DOCSTRING)
 class XLMProphetNetForCausalLM(XLMProphetNetPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config: XLMProphetNetConfig) -> None: ...

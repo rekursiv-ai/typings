@@ -1,12 +1,7 @@
 from collections.abc import Callable, Iterable, Sequence
 from dataclasses import dataclass
 from enum import Enum
-from typing import (
-    Any,
-    NewType,
-    Protocol,
-    TypeVar,
-)
+from typing import Any, NewType, Protocol, TypeVar
 
 import contextlib
 import functools

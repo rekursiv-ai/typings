@@ -9,15 +9,7 @@ from collections.abc import (
     Sequence,
 )
 from os import PathLike
-from typing import (
-    Any,
-    BinaryIO,
-    Generic,
-    Literal,
-    NamedTuple,
-    Protocol,
-    overload,
-)
+from typing import Any, BinaryIO, Generic, Literal, NamedTuple, Protocol, overload
 from typing_extensions import TypeVar
 
 import contextlib

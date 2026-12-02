@@ -192,10 +192,7 @@ class TFCamembertPreTrainedModel(TFPreTrainedModel):
     config_class = CamembertConfig
     base_model_prefix = ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertModel(TFCamembertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -241,10 +238,7 @@ class TFCamembertLMHead(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForMaskedLM(TFCamembertPreTrainedModel, TFMaskedLanguageModelingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...
@@ -286,10 +280,7 @@ class TFCamembertClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForSequenceClassification(
     TFCamembertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -324,10 +315,7 @@ class TFCamembertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForTokenClassification(
     TFCamembertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -363,10 +351,7 @@ class TFCamembertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForMultipleChoice(TFCamembertPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -397,10 +382,7 @@ class TFCamembertForMultipleChoice(TFCamembertPreTrainedModel, TFMultipleChoiceL
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForQuestionAnswering(
     TFCamembertPreTrainedModel,
     TFQuestionAnsweringLoss,
@@ -436,10 +418,7 @@ class TFCamembertForQuestionAnswering(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CAMEMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CAMEMBERT_START_DOCSTRING)
 class TFCamembertForCausalLM(TFCamembertPreTrainedModel, TFCausalLanguageModelingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: CamembertConfig, *inputs, **kwargs) -> None: ...

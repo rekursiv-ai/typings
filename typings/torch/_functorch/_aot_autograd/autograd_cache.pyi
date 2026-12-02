@@ -56,9 +56,7 @@ class AOTAutogradCachePickler(FxGraphCachePickler):
     def __init__(self, gm: torch.fx.GraphModule) -> None: ...
 
 @contextlib.contextmanager
-def normalize_placeholder_names(
-    gm: torch.fx.GraphModule,
-) -> Generator[None, Any]: ...
+def normalize_placeholder_names(gm: torch.fx.GraphModule) -> Generator[None, Any]: ...
 def autograd_cache_key(
     gm: torch.fx.GraphModule,
     example_inputs,

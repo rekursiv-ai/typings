@@ -133,10 +133,7 @@ class FlaxGPTJModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class FlaxGPTJModel(FlaxGPTJPreTrainedModel): ...
 
 class FlaxGPTJForCausalLMModule(nn.Module):
@@ -157,10 +154,7 @@ class FlaxGPTJForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class FlaxGPTJForCausalLM(FlaxGPTJPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

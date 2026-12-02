@@ -3,9 +3,7 @@ from typing import Any, overload
 from PIL import Image
 
 from .base import Pipeline, build_pipeline_init_args
-from ..utils import (
-    add_end_docstrings,
-)
+from ..utils import add_end_docstrings
 
 logger = ...
 

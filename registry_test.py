@@ -49,12 +49,7 @@ def test_registration_preserves_compiler_signatures(
     assert registry.lookup_backend("regular") is _compiler
 
 
-def _compiler(
-    graph: object,
-    inputs: list[Tensor],
-    *,
-    option: int = 2,
-) -> CompiledFn:
+def _compiler(graph: object, inputs: list[Tensor], *, option: int = 2) -> CompiledFn:
     del graph, inputs, option
     return _compiled
 

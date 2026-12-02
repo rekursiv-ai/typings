@@ -193,10 +193,7 @@ class TFRobertaPreLayerNormPreTrainedModel(TFPreTrainedModel):
 ROBERTA_PRELAYERNORM_START_DOCSTRING = ...
 ROBERTA_PRELAYERNORM_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormModel(TFRobertaPreLayerNormPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -242,10 +239,7 @@ class TFRobertaPreLayerNormLMHead(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormForMaskedLM(
     TFRobertaPreLayerNormPreTrainedModel,
     TFMaskedLanguageModelingLoss,
@@ -342,10 +336,7 @@ class TFRobertaPreLayerNormClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormForSequenceClassification(
     TFRobertaPreLayerNormPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -378,10 +369,7 @@ class TFRobertaPreLayerNormForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormForMultipleChoice(
     TFRobertaPreLayerNormPreTrainedModel,
     TFMultipleChoiceLoss,
@@ -417,10 +405,7 @@ class TFRobertaPreLayerNormForMultipleChoice(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormForTokenClassification(
     TFRobertaPreLayerNormPreTrainedModel,
     TFTokenClassificationLoss,
@@ -454,10 +439,7 @@ class TFRobertaPreLayerNormForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_PRELAYERNORM_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_PRELAYERNORM_START_DOCSTRING)
 class TFRobertaPreLayerNormForQuestionAnswering(
     TFRobertaPreLayerNormPreTrainedModel,
     TFQuestionAnsweringLoss,

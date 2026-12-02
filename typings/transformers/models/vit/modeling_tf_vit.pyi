@@ -164,10 +164,7 @@ class TFViTPreTrainedModel(TFPreTrainedModel):
 VIT_START_DOCSTRING = ...
 VIT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class TFViTModel(TFViTPreTrainedModel):
     def __init__(
         self,
@@ -204,10 +201,7 @@ class TFViTPooler(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class TFViTForImageClassification(TFViTPreTrainedModel, TFSequenceClassificationLoss):
     def __init__(self, config: ViTConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs

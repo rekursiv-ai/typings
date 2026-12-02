@@ -2,15 +2,8 @@ import numpy as np
 
 from .modeling_depth_pro import DepthProDepthEstimatorOutput
 from ...image_processing_utils import BaseImageProcessor
-from ...image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
-from ...utils import (
-    TensorType,
-    filter_out_non_signature_kwargs,
-)
+from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
+from ...utils import TensorType, filter_out_non_signature_kwargs
 from ...utils.import_utils import requires
 
 """Image processor class for DepthPro."""

@@ -188,10 +188,7 @@ class TFViTMAEPreTrainedModel(TFPreTrainedModel):
 VIT_MAE_START_DOCSTRING = ...
 VIT_MAE_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    VIT_MAE_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_MAE_START_DOCSTRING)
 class TFViTMAEModel(TFViTMAEPreTrainedModel):
     def __init__(self, config: ViTMAEConfig, *inputs, **kwargs) -> None: ...
     def get_input_embeddings(self): ...
@@ -231,10 +228,7 @@ class TFViTMAEDecoder(keras.layers.Layer):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | TFViTMAEDecoderOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    VIT_MAE_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_MAE_START_DOCSTRING)
 class TFViTMAEForPreTraining(TFViTMAEPreTrainedModel):
     def __init__(self, config) -> None: ...
     def get_input_embeddings(self): ...

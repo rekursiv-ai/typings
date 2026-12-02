@@ -48,10 +48,7 @@ class TFFlaubertPreTrainedModel(TFPreTrainedModel):
     def dummy_inputs(self):  # -> dict[str, Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertModel(TFFlaubertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -152,10 +149,7 @@ class TFFlaubertWithLMHeadModelOutput(ModelOutput):
     hidden_states: tuple[tf.Tensor] | None = ...
     attentions: tuple[tf.Tensor] | None = ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertWithLMHeadModel(TFFlaubertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_lm_head(self):  # -> TFFlaubertPredLayer:
@@ -193,10 +187,7 @@ class TFFlaubertWithLMHeadModel(TFFlaubertPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertForSequenceClassification(
     TFFlaubertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -231,10 +222,7 @@ class TFFlaubertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertForQuestionAnsweringSimple(
     TFFlaubertPreTrainedModel,
     TFQuestionAnsweringLoss,
@@ -270,10 +258,7 @@ class TFFlaubertForQuestionAnsweringSimple(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertForTokenClassification(
     TFFlaubertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -308,10 +293,7 @@ class TFFlaubertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FLAUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., FLAUBERT_START_DOCSTRING)
 class TFFlaubertForMultipleChoice(TFFlaubertPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @property

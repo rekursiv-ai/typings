@@ -261,10 +261,7 @@ class TFBertForPreTrainingOutput(ModelOutput):
 BERT_START_DOCSTRING = ...
 BERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertModel(TFBertPreTrainedModel):
     def __init__(
         self,
@@ -302,10 +299,7 @@ class TFBertModel(TFBertPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForPreTraining(TFBertPreTrainedModel, TFBertPreTrainingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: BertConfig, *inputs, **kwargs) -> None: ...
@@ -415,10 +409,7 @@ class TFBertLMHeadModel(TFBertPreTrainedModel, TFCausalLanguageModelingLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForNextSentencePrediction(
     TFBertPreTrainedModel,
     TFNextSentencePredictionLoss,
@@ -450,10 +441,7 @@ class TFBertForNextSentencePrediction(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForSequenceClassification(
     TFBertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -489,10 +477,7 @@ class TFBertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForMultipleChoice(TFBertPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -523,10 +508,7 @@ class TFBertForMultipleChoice(TFBertPreTrainedModel, TFMultipleChoiceLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForTokenClassification(TFBertPreTrainedModel, TFTokenClassificationLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -559,10 +541,7 @@ class TFBertForTokenClassification(TFBertPreTrainedModel, TFTokenClassificationL
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., BERT_START_DOCSTRING)
 class TFBertForQuestionAnswering(TFBertPreTrainedModel, TFQuestionAnsweringLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: BertConfig, *inputs, **kwargs) -> None: ...

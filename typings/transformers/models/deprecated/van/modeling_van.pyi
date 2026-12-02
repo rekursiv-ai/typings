@@ -129,10 +129,7 @@ class VanPreTrainedModel(PreTrainedModel):
 VAN_START_DOCSTRING = ...
 VAN_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    VAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., VAN_START_DOCSTRING)
 class VanModel(VanPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(VAN_INPUTS_DOCSTRING)
@@ -150,10 +147,7 @@ class VanModel(VanPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | BaseModelOutputWithPoolingAndNoAttention: ...
 
-@add_start_docstrings(
-    ...,
-    VAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., VAN_START_DOCSTRING)
 class VanForImageClassification(VanPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(VAN_INPUTS_DOCSTRING)

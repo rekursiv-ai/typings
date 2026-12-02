@@ -119,10 +119,7 @@ class TFRagModel(TFRagPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings_to_model_forward(
-    ...,
-    RAG_START_DOCSTRING,
-)
+@add_start_docstrings_to_model_forward(..., RAG_START_DOCSTRING)
 class TFRagTokenForGeneration(TFRagPreTrainedModel, TFCausalLanguageModelingLoss):
     load_weight_prefix = ...
     def __init__(
@@ -223,10 +220,7 @@ class TFRagTokenForGeneration(TFRagPreTrainedModel, TFCausalLanguageModelingLoss
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings_to_model_forward(
-    ...,
-    RAG_START_DOCSTRING,
-)
+@add_start_docstrings_to_model_forward(..., RAG_START_DOCSTRING)
 class TFRagSequenceForGeneration(TFRagPreTrainedModel, TFCausalLanguageModelingLoss):
     load_weight_prefix = ...
     def __init__(

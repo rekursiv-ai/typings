@@ -190,10 +190,7 @@ class FlaxResNetModule(nn.Module):
         return_dict: bool = ...,
     ) -> FlaxBaseModelOutputWithPoolingAndNoAttention: ...
 
-@add_start_docstrings(
-    ...,
-    RESNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., RESNET_START_DOCSTRING)
 class FlaxResNetModel(FlaxResNetPreTrainedModel): ...
 
 FLAX_VISION_MODEL_DOCSTRING = ...
@@ -219,10 +216,7 @@ class FlaxResNetForImageClassificationModule(nn.Module):
     ):  # -> FlaxImageClassifierOutputWithNoAttention:
         ...
 
-@add_start_docstrings(
-    ...,
-    RESNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., RESNET_START_DOCSTRING)
 class FlaxResNetForImageClassification(FlaxResNetPreTrainedModel): ...
 
 FLAX_VISION_CLASSIF_DOCSTRING = ...

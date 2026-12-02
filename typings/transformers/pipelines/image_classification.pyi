@@ -3,10 +3,7 @@ from typing import Any, overload
 from PIL import Image
 
 from .base import Pipeline, build_pipeline_init_args
-from ..utils import (
-    ExplicitEnum,
-    add_end_docstrings,
-)
+from ..utils import ExplicitEnum, add_end_docstrings
 
 logger = ...
 
@@ -20,10 +17,7 @@ class ClassificationFunction(ExplicitEnum):
     SOFTMAX = ...
     NONE = ...
 
-@add_end_docstrings(
-    build_pipeline_init_args(has_image_processor=True),
-    ...,
-)
+@add_end_docstrings(build_pipeline_init_args(has_image_processor=True), ...)
 class ImageClassificationPipeline(Pipeline):
     function_to_apply: ClassificationFunction = ...
     _load_processor = ...

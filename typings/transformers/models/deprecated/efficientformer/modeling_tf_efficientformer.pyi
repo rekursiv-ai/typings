@@ -229,10 +229,7 @@ class TFEfficientFormerPreTrainedModel(TFPreTrainedModel):
 EFFICIENTFORMER_START_DOCSTRING = ...
 EFFICIENTFORMER_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class TFEfficientFormerModel(TFEfficientFormerPreTrainedModel):
     def __init__(self, config: EfficientFormerConfig, **kwargs) -> None: ...
     @unpack_inputs
@@ -255,10 +252,7 @@ class TFEfficientFormerModel(TFEfficientFormerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class TFEfficientFormerForImageClassification(
     TFEfficientFormerPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -292,10 +286,7 @@ class TFEfficientFormerForImageClassificationWithTeacherOutput(ModelOutput):
     hidden_states: tuple[tf.Tensor] | None = ...
     attentions: tuple[tf.Tensor] | None = ...
 
-@add_start_docstrings(
-    ...,
-    EFFICIENTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., EFFICIENTFORMER_START_DOCSTRING)
 class TFEfficientFormerForImageClassificationWithTeacher(
     TFEfficientFormerPreTrainedModel,
 ):

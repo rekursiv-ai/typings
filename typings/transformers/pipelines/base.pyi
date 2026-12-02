@@ -15,12 +15,7 @@ from ..modeling_utils import PreTrainedModel
 from ..models.auto import AutoConfig
 from ..processing_utils import ProcessorMixin
 from ..tokenization_utils import PreTrainedTokenizer
-from ..utils import (
-    ModelOutput,
-    PushToHubMixin,
-    add_end_docstrings,
-    is_torch_available,
-)
+from ..utils import ModelOutput, PushToHubMixin, add_end_docstrings, is_torch_available
 from ..utils.deprecation import deprecate_kwarg
 
 type GenericTensor = list[GenericTensor] | torch.Tensor | tf.Tensor

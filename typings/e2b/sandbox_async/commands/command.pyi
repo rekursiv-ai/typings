@@ -6,10 +6,7 @@ from e2b.sandbox.commands.main import ProcessInfo
 from e2b.sandbox_async.commands.command_handle import AsyncCommandHandle
 
 class Commands:
-    async def list(
-        self,
-        request_timeout: float | None = ...,
-    ) -> list[ProcessInfo]: ...
+    async def list(self, request_timeout: float | None = ...) -> list[ProcessInfo]: ...
     @overload
     def run(
         self,

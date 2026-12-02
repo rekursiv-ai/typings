@@ -189,10 +189,7 @@ class FlaxDinov2Module(nn.Module):
     ):  # -> tuple[Any, Any, *tuple[Any, ...]] | FlaxBaseModelOutputWithPooling:
         ...
 
-@add_start_docstrings(
-    ...,
-    DINOV2_START_DOCSTRING,
-)
+@add_start_docstrings(..., DINOV2_START_DOCSTRING)
 class FlaxDinov2Model(FlaxDinov2PreTrainedModel): ...
 
 FLAX_VISION_MODEL_DOCSTRING = ...
@@ -212,10 +209,7 @@ class FlaxDinov2ForImageClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    DINOV2_START_DOCSTRING,
-)
+@add_start_docstrings(..., DINOV2_START_DOCSTRING)
 class FlaxDinov2ForImageClassification(FlaxDinov2PreTrainedModel): ...
 
 FLAX_VISION_CLASSIFICATION_DOCSTRING = ...

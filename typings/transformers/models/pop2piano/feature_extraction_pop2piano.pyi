@@ -2,9 +2,7 @@ import numpy as np
 
 from ...feature_extraction_sequence_utils import SequenceFeatureExtractor
 from ...feature_extraction_utils import BatchFeature
-from ...utils import (
-    TensorType,
-)
+from ...utils import TensorType
 from ...utils.import_utils import requires
 
 """Feature extractor class for Pop2Piano"""

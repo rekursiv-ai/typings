@@ -200,10 +200,7 @@ class TFMarianMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MARIAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., MARIAN_START_DOCSTRING)
 class TFMarianModel(TFMarianPreTrainedModel):
     def __init__(self, config: MarianConfig, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFMarianEncoder:
@@ -249,10 +246,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    MARIAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., MARIAN_START_DOCSTRING)
 class TFMarianMTModel(TFMarianPreTrainedModel, TFCausalLanguageModelingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...

@@ -182,10 +182,7 @@ class TFTransfoXLSequenceClassifierOutputWithPast(ModelOutput):
 TRANSFO_XL_START_DOCSTRING = ...
 TRANSFO_XL_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TFTransfoXLModel(TFTransfoXLPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -207,10 +204,7 @@ class TFTransfoXLModel(TFTransfoXLPreTrainedModel):
         training: bool = ...,
     ) -> TFTransfoXLModelOutput | tuple[tf.Tensor]: ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TFTransfoXLLMHeadModel(TFTransfoXLPreTrainedModel):
     def __init__(self, config) -> None: ...
     def get_output_embeddings(self):  # -> None:
@@ -251,10 +245,7 @@ class TFTransfoXLLMHeadModel(TFTransfoXLPreTrainedModel):
     ):  # -> tuple[Any, Any] | tuple[Any] | None:
         ...
 
-@add_start_docstrings(
-    ...,
-    TRANSFO_XL_START_DOCSTRING,
-)
+@add_start_docstrings(..., TRANSFO_XL_START_DOCSTRING)
 class TFTransfoXLForSequenceClassification(
     TFTransfoXLPreTrainedModel,
     TFSequenceClassificationLoss,

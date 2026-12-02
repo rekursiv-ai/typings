@@ -230,10 +230,7 @@ class TFHubertPreTrainedModel(TFPreTrainedModel):
 HUBERT_START_DOCSTRING = ...
 HUBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    HUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., HUBERT_START_DOCSTRING)
 class TFHubertModel(TFHubertPreTrainedModel):
     def __init__(self, config: HubertConfig, *inputs, **kwargs) -> None: ...
     @add_start_docstrings_to_model_forward(HUBERT_INPUTS_DOCSTRING)
@@ -258,10 +255,7 @@ class TFHubertModel(TFHubertPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    HUBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., HUBERT_START_DOCSTRING)
 class TFHubertForCTC(TFHubertPreTrainedModel):
     def __init__(self, config: HubertConfig, *inputs, **kwargs) -> None: ...
     def freeze_feature_extractor(self):  # -> None:

@@ -4,9 +4,7 @@ import PIL
 from .modeling_vitpose import VitPoseEstimatorOutput
 from ...image_processing_utils import BaseImageProcessor
 from ...image_utils import ChannelDimension, ImageInput
-from ...utils import (
-    TensorType,
-)
+from ...utils import TensorType
 
 """Image processor class for VitPose."""
 logger = ...

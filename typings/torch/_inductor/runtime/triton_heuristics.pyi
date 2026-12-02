@@ -1,10 +1,5 @@
 from collections.abc import Callable, Container
-from typing import (
-    Any,
-    Generic,
-    Literal,
-    TypeVar,
-)
+from typing import Any, Generic, Literal, TypeVar
 
 import dataclasses
 

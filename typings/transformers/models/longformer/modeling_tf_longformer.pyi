@@ -230,10 +230,7 @@ class TFLongformerPreTrainedModel(TFPreTrainedModel):
 LONGFORMER_START_DOCSTRING = ...
 LONGFORMER_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerModel(TFLongformerPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -257,10 +254,7 @@ class TFLongformerModel(TFLongformerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerForMaskedLM(
     TFLongformerPreTrainedModel,
     TFMaskedLanguageModelingLoss,
@@ -300,10 +294,7 @@ class TFLongformerForMaskedLM(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerForQuestionAnswering(
     TFLongformerPreTrainedModel,
     TFQuestionAnsweringLoss,
@@ -346,10 +337,7 @@ class TFLongformerClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerForSequenceClassification(
     TFLongformerPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -383,10 +371,7 @@ class TFLongformerForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerForMultipleChoice(TFLongformerPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_missing = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...
@@ -420,10 +405,7 @@ class TFLongformerForMultipleChoice(TFLongformerPreTrainedModel, TFMultipleChoic
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LONGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGFORMER_START_DOCSTRING)
 class TFLongformerForTokenClassification(
     TFLongformerPreTrainedModel,
     TFTokenClassificationLoss,

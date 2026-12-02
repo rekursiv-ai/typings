@@ -7,10 +7,7 @@ from ..utils import add_end_docstrings
 
 logger = ...
 
-@add_end_docstrings(
-    build_pipeline_init_args(has_image_processor=True),
-    ...,
-)
+@add_end_docstrings(build_pipeline_init_args(has_image_processor=True), ...)
 class MaskGenerationPipeline(ChunkPipeline):
     _load_processor = ...
     _load_image_processor = ...

@@ -196,10 +196,7 @@ class TFMBartMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class TFMBartModel(TFMBartPreTrainedModel):
     def __init__(self, config: MBartConfig, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFMBartEncoder:
@@ -245,10 +242,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    MBART_START_DOCSTRING,
-)
+@add_start_docstrings(..., MBART_START_DOCSTRING)
 class TFMBartForConditionalGeneration(
     TFMBartPreTrainedModel,
     TFCausalLanguageModelingLoss,

@@ -237,10 +237,7 @@ class TFTapasPreTrainedModel(TFPreTrainedModel):
 TAPAS_START_DOCSTRING = ...
 TAPAS_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    TAPAS_START_DOCSTRING,
-)
+@add_start_docstrings(..., TAPAS_START_DOCSTRING)
 class TFTapasModel(TFTapasPreTrainedModel):
     def __init__(self, config: TapasConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -310,10 +307,7 @@ class TFTapasComputeColumnLogits(keras.layers.Layer):
         allow_empty_column_selection,
     ) -> tf.Tensor: ...
 
-@add_start_docstrings(
-    ...,
-    TAPAS_START_DOCSTRING,
-)
+@add_start_docstrings(..., TAPAS_START_DOCSTRING)
 class TFTapasForQuestionAnswering(TFTapasPreTrainedModel):
     def __init__(self, config: TapasConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -346,10 +340,7 @@ class TFTapasForQuestionAnswering(TFTapasPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    TAPAS_START_DOCSTRING,
-)
+@add_start_docstrings(..., TAPAS_START_DOCSTRING)
 class TFTapasForSequenceClassification(
     TFTapasPreTrainedModel,
     TFSequenceClassificationLoss,
