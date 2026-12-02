@@ -216,10 +216,7 @@ class TFLayoutLMv3PreTrainedModel(TFPreTrainedModel):
 LAYOUTLMV3_START_DOCSTRING = ...
 LAYOUTLMV3_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLMV3_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLMV3_START_DOCSTRING)
 class TFLayoutLMv3Model(TFLayoutLMv3PreTrainedModel):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...
@@ -258,10 +255,7 @@ class TFLayoutLMv3ClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLMV3_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLMV3_START_DOCSTRING)
 class TFLayoutLMv3ForSequenceClassification(
     TFLayoutLMv3PreTrainedModel,
     TFSequenceClassificationLoss,
@@ -299,10 +293,7 @@ class TFLayoutLMv3ForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLMV3_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLMV3_START_DOCSTRING)
 class TFLayoutLMv3ForTokenClassification(
     TFLayoutLMv3PreTrainedModel,
     TFTokenClassificationLoss,
@@ -340,10 +331,7 @@ class TFLayoutLMv3ForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLMV3_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLMV3_START_DOCSTRING)
 class TFLayoutLMv3ForQuestionAnswering(
     TFLayoutLMv3PreTrainedModel,
     TFQuestionAnsweringLoss,

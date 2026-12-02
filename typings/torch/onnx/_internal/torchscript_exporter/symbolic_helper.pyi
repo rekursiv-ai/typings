@@ -4,9 +4,7 @@ from typing import (
     Literal,
     TypeVar as _TypeVar,
 )
-from typing_extensions import (
-    ParamSpec as _ParamSpec,
-)
+from typing_extensions import ParamSpec as _ParamSpec
 
 from torch import _C
 from torch.onnx._internal.torchscript_exporter import jit_utils

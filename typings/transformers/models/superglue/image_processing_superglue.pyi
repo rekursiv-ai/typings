@@ -5,11 +5,7 @@ import torch
 
 from .modeling_superglue import KeypointMatchingOutput
 from ...image_processing_utils import BaseImageProcessor, BatchFeature
-from ...image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
+from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
 from ...utils import TensorType
 from ...utils.import_utils import requires
 

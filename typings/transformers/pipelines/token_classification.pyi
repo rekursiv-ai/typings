@@ -3,10 +3,7 @@ from typing import Any, overload
 import numpy as np
 
 from .base import ArgumentHandler, ChunkPipeline, build_pipeline_init_args
-from ..utils import (
-    ExplicitEnum,
-    add_end_docstrings,
-)
+from ..utils import ExplicitEnum, add_end_docstrings
 
 class TokenClassificationArgumentHandler(ArgumentHandler):
     def __call__(
@@ -23,10 +20,7 @@ class AggregationStrategy(ExplicitEnum):
     AVERAGE = ...
     MAX = ...
 
-@add_end_docstrings(
-    build_pipeline_init_args(has_tokenizer=True),
-    ...,
-)
+@add_end_docstrings(build_pipeline_init_args(has_tokenizer=True), ...)
 class TokenClassificationPipeline(ChunkPipeline):
     default_input_names = ...
     _load_processor = ...

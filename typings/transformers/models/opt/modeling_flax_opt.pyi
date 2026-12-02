@@ -143,10 +143,7 @@ class FlaxOPTModel(FlaxOPTPreTrainedModel):
     config: OPTConfig
     dtype: jnp.dtype = ...
 
-@add_start_docstrings(
-    ...,
-    OPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPT_START_DOCSTRING)
 class FlaxOPTForCausalLMModule(nn.Module):
     config: OPTConfig
     dtype: jnp.dtype = ...
@@ -165,10 +162,7 @@ class FlaxOPTForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | ndarray | tuple[()] | tuple[Any | ndarray, ...] | tuple[ndarray, ...] | tuple[Any | ndarray | tuple[()] | tuple[Any | ndarray, ...] | tuple[ndarray, ...] | None, ...], ...]] | FlaxMaskedLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPT_START_DOCSTRING)
 class FlaxOPTForCausalLM(FlaxOPTPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

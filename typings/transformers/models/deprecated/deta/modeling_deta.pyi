@@ -260,10 +260,7 @@ class DetaDecoder(DetaPreTrainedModel):
     ):  # -> tuple[Any | Tensor | tuple[Any, ...] | tuple[()], ...] | DetaDecoderOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    DETA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DETA_START_DOCSTRING)
 class DetaModel(DetaPreTrainedModel):
     def __init__(self, config: DetaConfig) -> None: ...
     def get_encoder(self):  # -> DetaEncoder:
@@ -301,10 +298,7 @@ class DetaModel(DetaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.FloatTensor] | DetaModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    DETA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DETA_START_DOCSTRING)
 class DetaForObjectDetection(DetaPreTrainedModel):
     _tied_weights_keys = ...
     _no_split_modules = ...

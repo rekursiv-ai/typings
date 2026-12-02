@@ -246,10 +246,7 @@ class TFDebertaPreTrainedModel(TFPreTrainedModel):
 DEBERTA_START_DOCSTRING = ...
 DEBERTA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    DEBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEBERTA_START_DOCSTRING)
 class TFDebertaModel(TFDebertaPreTrainedModel):
     def __init__(self, config: DebertaConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -305,10 +302,7 @@ class TFDebertaForMaskedLM(TFDebertaPreTrainedModel, TFMaskedLanguageModelingLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEBERTA_START_DOCSTRING)
 class TFDebertaForSequenceClassification(
     TFDebertaPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -339,10 +333,7 @@ class TFDebertaForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEBERTA_START_DOCSTRING)
 class TFDebertaForTokenClassification(
     TFDebertaPreTrainedModel,
     TFTokenClassificationLoss,
@@ -373,10 +364,7 @@ class TFDebertaForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DEBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., DEBERTA_START_DOCSTRING)
 class TFDebertaForQuestionAnswering(TFDebertaPreTrainedModel, TFQuestionAnsweringLoss):
     def __init__(self, config: DebertaConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs

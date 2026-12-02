@@ -233,10 +233,7 @@ class RealmBertModel(RealmPreTrainedModel):
     ):  # -> BaseModelOutputWithPoolingAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    REALM_START_DOCSTRING,
-)
+@add_start_docstrings(..., REALM_START_DOCSTRING)
 class RealmEmbedder(RealmPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...
@@ -264,10 +261,7 @@ class RealmEmbedder(RealmPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | RealmEmbedderOutput: ...
 
-@add_start_docstrings(
-    ...,
-    REALM_START_DOCSTRING,
-)
+@add_start_docstrings(..., REALM_START_DOCSTRING)
 class RealmScorer(RealmPreTrainedModel):
     def __init__(self, config, query_embedder=...) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -294,10 +288,7 @@ class RealmScorer(RealmPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | RealmScorerOutput: ...
 
-@add_start_docstrings(
-    ...,
-    REALM_START_DOCSTRING,
-)
+@add_start_docstrings(..., REALM_START_DOCSTRING)
 class RealmKnowledgeAugEncoder(RealmPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...
@@ -359,10 +350,7 @@ class RealmReader(RealmPreTrainedModel):
 
 REALM_FOR_OPEN_QA_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    REALM_START_DOCSTRING,
-)
+@add_start_docstrings(..., REALM_START_DOCSTRING)
 class RealmForOpenQA(RealmPreTrainedModel):
     def __init__(self, config, retriever=...) -> None: ...
     @property

@@ -3,11 +3,7 @@ from typing import Any, overload
 from PIL import Image
 
 from .base import ChunkPipeline, build_pipeline_init_args
-from ..utils import (
-    ExplicitEnum,
-    add_end_docstrings,
-    is_pytesseract_available,
-)
+from ..utils import ExplicitEnum, add_end_docstrings, is_pytesseract_available
 
 TESSERACT_LOADED = ...
 if is_pytesseract_available():

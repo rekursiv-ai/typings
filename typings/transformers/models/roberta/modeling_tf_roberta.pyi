@@ -193,10 +193,7 @@ class TFRobertaPreTrainedModel(TFPreTrainedModel):
 ROBERTA_START_DOCSTRING = ...
 ROBERTA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class TFRobertaModel(TFRobertaPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -328,10 +325,7 @@ class TFRobertaClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class TFRobertaForSequenceClassification(
     TFRobertaPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -366,10 +360,7 @@ class TFRobertaForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class TFRobertaForMultipleChoice(TFRobertaPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -400,10 +391,7 @@ class TFRobertaForMultipleChoice(TFRobertaPreTrainedModel, TFMultipleChoiceLoss)
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class TFRobertaForTokenClassification(
     TFRobertaPreTrainedModel,
     TFTokenClassificationLoss,
@@ -439,10 +427,7 @@ class TFRobertaForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROBERTA_START_DOCSTRING)
 class TFRobertaForQuestionAnswering(TFRobertaPreTrainedModel, TFQuestionAnsweringLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...

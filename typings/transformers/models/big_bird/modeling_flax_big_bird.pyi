@@ -320,10 +320,7 @@ class FlaxBigBirdModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxBaseModelOutputWithPoolingAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdModel(FlaxBigBirdPreTrainedModel): ...
 
 class FlaxBigBirdForPreTrainingModule(nn.Module):
@@ -346,10 +343,7 @@ class FlaxBigBirdForPreTrainingModule(nn.Module):
     ):  # -> tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxBigBirdForPreTrainingOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForPreTraining(FlaxBigBirdPreTrainedModel): ...
 
 FLAX_BIG_BIRD_FOR_PRETRAINING_DOCSTRING = ...
@@ -374,10 +368,7 @@ class FlaxBigBirdForMaskedLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxMaskedLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForMaskedLM(FlaxBigBirdPreTrainedModel): ...
 
 class FlaxBigBirdClassificationHead(nn.Module):
@@ -407,10 +398,7 @@ class FlaxBigBirdForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForSequenceClassification(FlaxBigBirdPreTrainedModel): ...
 
 class FlaxBigBirdForMultipleChoiceModule(nn.Module):
@@ -433,10 +421,7 @@ class FlaxBigBirdForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForMultipleChoice(FlaxBigBirdPreTrainedModel):
     def __init__(
         self,
@@ -468,10 +453,7 @@ class FlaxBigBirdForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForTokenClassification(FlaxBigBirdPreTrainedModel): ...
 
 class FlaxBigBirdForQuestionAnsweringHead(nn.Module):
@@ -503,10 +485,7 @@ class FlaxBigBirdForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | tuple[Array, Array, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxBigBirdForQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForQuestionAnswering(FlaxBigBirdPreTrainedModel):
     @add_start_docstrings_to_model_forward(
         BIG_BIRD_INPUTS_DOCSTRING.format("batch_size, sequence_length"),
@@ -553,10 +532,7 @@ class FlaxBigBirdForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | tuple[Any, Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Any | Array | None, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BIG_BIRD_START_DOCSTRING,
-)
+@add_start_docstrings(..., BIG_BIRD_START_DOCSTRING)
 class FlaxBigBirdForCausalLM(FlaxBigBirdPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

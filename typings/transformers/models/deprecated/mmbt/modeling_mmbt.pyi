@@ -27,10 +27,7 @@ class ModalEmbeddings(nn.Module):
 MMBT_START_DOCSTRING = ...
 MMBT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MMBT_START_DOCSTRING,
-)
+@add_start_docstrings(..., MMBT_START_DOCSTRING)
 class MMBTModel(nn.Module, ModuleUtilsMixin):
     def __init__(self, config, transformer, encoder) -> None: ...
     @add_start_docstrings_to_model_forward(MMBT_INPUTS_DOCSTRING)
@@ -63,11 +60,7 @@ class MMBTModel(nn.Module, ModuleUtilsMixin):
     def set_input_embeddings(self, value):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MMBT_START_DOCSTRING,
-    MMBT_INPUTS_DOCSTRING,
-)
+@add_start_docstrings(..., MMBT_START_DOCSTRING, MMBT_INPUTS_DOCSTRING)
 class MMBTForClassification(nn.Module):
     def __init__(self, config, transformer, encoder) -> None: ...
     def forward(

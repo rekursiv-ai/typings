@@ -275,10 +275,7 @@ class TFCvtPreTrainedModel(TFPreTrainedModel):
 TFCVT_START_DOCSTRING = ...
 TFCVT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    TFCVT_START_DOCSTRING,
-)
+@add_start_docstrings(..., TFCVT_START_DOCSTRING)
 class TFCvtModel(TFCvtPreTrainedModel):
     def __init__(self, config: CvtConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -297,10 +294,7 @@ class TFCvtModel(TFCvtPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    TFCVT_START_DOCSTRING,
-)
+@add_start_docstrings(..., TFCVT_START_DOCSTRING)
 class TFCvtForImageClassification(TFCvtPreTrainedModel, TFSequenceClassificationLoss):
     def __init__(self, config: CvtConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs

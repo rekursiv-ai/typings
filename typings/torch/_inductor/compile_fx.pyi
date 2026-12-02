@@ -2,14 +2,7 @@ from abc import ABC, abstractmethod
 from collections.abc import Callable, Generator, Sequence
 from contextlib import AbstractContextManager
 from dataclasses import dataclass
-from typing import (
-    TYPE_CHECKING,
-    Any,
-    Protocol,
-    TypeVar,
-    Unpack,
-    override,
-)
+from typing import TYPE_CHECKING, Any, Protocol, TypeVar, Unpack, override
 from typing_extensions import ParamSpec, TypedDict
 
 import contextlib

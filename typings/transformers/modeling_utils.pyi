@@ -16,10 +16,7 @@ from .configuration_utils import PretrainedConfig
 from .generation import CompileConfig
 from .integrations import PeftAdapterMixin
 from .quantizers import HfQuantizer
-from .utils import (
-    PushToHubMixin,
-    is_accelerate_available,
-)
+from .utils import PushToHubMixin, is_accelerate_available
 from .utils.generic import GeneralInterface, OutputRecorder
 from .utils.import_utils import is_sagemaker_mp_enabled
 
@@ -68,9 +65,7 @@ def get_torch_context_manager_or_global_device():  # -> device | None:
     ...
 def get_parameter_device(parameter: nn.Module | ModuleUtilsMixin):  # -> device:
     ...
-def get_parameter_dtype(
-    parameter: nn.Module | ModuleUtilsMixin,
-):  # -> dtype | None:
+def get_parameter_dtype(parameter: nn.Module | ModuleUtilsMixin):  # -> dtype | None:
     ...
 def get_state_dict_dtype(state_dict): ...
 def load_sharded_checkpoint(

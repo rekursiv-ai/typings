@@ -176,10 +176,7 @@ class TFConvBertPreTrainedModel(TFPreTrainedModel):
 CONVBERT_START_DOCSTRING = ...
 CONVBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertModel(TFConvBertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -227,10 +224,7 @@ class TFConvBertGeneratorPredictions(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertForMaskedLM(TFConvBertPreTrainedModel, TFMaskedLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_lm_head(self):  # -> TFConvBertMaskedLMHead:
@@ -268,10 +262,7 @@ class TFConvBertClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertForSequenceClassification(
     TFConvBertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -303,10 +294,7 @@ class TFConvBertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertForMultipleChoice(TFConvBertPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -335,10 +323,7 @@ class TFConvBertForMultipleChoice(TFConvBertPreTrainedModel, TFMultipleChoiceLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertForTokenClassification(
     TFConvBertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -370,10 +355,7 @@ class TFConvBertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVBERT_START_DOCSTRING)
 class TFConvBertForQuestionAnswering(
     TFConvBertPreTrainedModel,
     TFQuestionAnsweringLoss,

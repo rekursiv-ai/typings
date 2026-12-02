@@ -352,10 +352,7 @@ class FlaxLongT5PreTrainedModel(FlaxPreTrainedModel):
 
 LONGT5_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LONGT5_START_DOCSTRING,
-)
+@add_start_docstrings(..., LONGT5_START_DOCSTRING)
 class FlaxLongT5Module(nn.Module):
     config: LongT5Config
     dtype: jnp.dtype = ...

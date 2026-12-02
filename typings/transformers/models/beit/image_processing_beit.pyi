@@ -3,10 +3,7 @@ import PIL
 
 from ...image_processing_utils import INIT_SERVICE_KWARGS, BaseImageProcessor
 from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
-from ...utils import (
-    TensorType,
-    filter_out_non_signature_kwargs,
-)
+from ...utils import TensorType, filter_out_non_signature_kwargs
 from ...utils.import_utils import requires
 
 """Image processor class for Beit."""

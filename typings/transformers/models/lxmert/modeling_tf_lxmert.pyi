@@ -223,10 +223,7 @@ class TFLxmertPreTrainedModel(TFPreTrainedModel):
 LXMERT_START_DOCSTRING = ...
 LXMERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LXMERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., LXMERT_START_DOCSTRING)
 class TFLxmertModel(TFLxmertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs

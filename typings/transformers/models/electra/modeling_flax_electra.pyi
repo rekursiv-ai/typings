@@ -242,10 +242,7 @@ class FlaxElectraModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...] | FlaxBaseModelOutputWithPastAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraModel(FlaxElectraPreTrainedModel): ...
 
 class FlaxElectraTiedDense(nn.Module):
@@ -301,10 +298,7 @@ class FlaxElectraForPreTrainingModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxElectraForPreTrainingOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForPreTraining(FlaxElectraPreTrainedModel): ...
 
 FLAX_ELECTRA_FOR_PRETRAINING_DOCSTRING = ...
@@ -329,10 +323,7 @@ class FlaxElectraForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForTokenClassification(FlaxElectraPreTrainedModel): ...
 
 def identity(x, **kwargs): ...
@@ -364,10 +355,7 @@ class FlaxElectraForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForMultipleChoice(FlaxElectraPreTrainedModel): ...
 
 class FlaxElectraForQuestionAnsweringModule(nn.Module):
@@ -390,10 +378,7 @@ class FlaxElectraForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForQuestionAnswering(FlaxElectraPreTrainedModel): ...
 
 class FlaxElectraClassificationHead(nn.Module):
@@ -423,10 +408,7 @@ class FlaxElectraForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForSequenceClassification(FlaxElectraPreTrainedModel): ...
 
 class FlaxElectraForCausalLMModule(nn.Module):
@@ -452,10 +434,7 @@ class FlaxElectraForCausalLMModule(nn.Module):
     ):  # -> tuple[Array | Any, *tuple[Any | tuple[Any, ...] | tuple[()] | tuple[Array | Any, ...], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    ELECTRA_START_DOCSTRING,
-)
+@add_start_docstrings(..., ELECTRA_START_DOCSTRING)
 class FlaxElectraForCausalLM(FlaxElectraPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

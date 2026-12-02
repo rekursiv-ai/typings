@@ -115,19 +115,13 @@ class Speech2Text2Decoder(Speech2Text2PreTrainedModel):
         return_dict=...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    SPEECH_TO_TEXT_2_START_DOCSTRING,
-)
+@add_start_docstrings(..., SPEECH_TO_TEXT_2_START_DOCSTRING)
 class Speech2Text2DecoderWrapper(Speech2Text2PreTrainedModel):
     def __init__(self, config) -> None: ...
     def forward(self, *args, **kwargs):  # -> Any:
         ...
 
-@add_start_docstrings(
-    ...,
-    SPEECH_TO_TEXT_2_START_DOCSTRING,
-)
+@add_start_docstrings(..., SPEECH_TO_TEXT_2_START_DOCSTRING)
 class Speech2Text2ForCausalLM(Speech2Text2PreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...

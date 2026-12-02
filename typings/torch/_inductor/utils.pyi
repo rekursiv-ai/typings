@@ -22,9 +22,7 @@ from typing import (
     TypeVar,
     dataclass_transform,
 )
-from typing_extensions import (
-    ParamSpec,
-)
+from typing_extensions import ParamSpec
 
 import contextlib
 import dataclasses

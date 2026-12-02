@@ -220,10 +220,7 @@ class TFRemBertPreTrainedModel(TFPreTrainedModel):
 REMBERT_START_DOCSTRING = ...
 REMBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertModel(TFRemBertPreTrainedModel):
     def __init__(self, config: RemBertConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -285,10 +282,7 @@ class TFRemBertForMaskedLM(TFRemBertPreTrainedModel, TFMaskedLanguageModelingLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertForCausalLM(TFRemBertPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config: RemBertConfig, *inputs, **kwargs) -> None: ...
     def get_lm_head(self) -> keras.layers.Layer: ...
@@ -327,10 +321,7 @@ class TFRemBertForCausalLM(TFRemBertPreTrainedModel, TFCausalLanguageModelingLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertForSequenceClassification(
     TFRemBertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -362,10 +353,7 @@ class TFRemBertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertForMultipleChoice(TFRemBertPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config: RemBertConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -394,10 +382,7 @@ class TFRemBertForMultipleChoice(TFRemBertPreTrainedModel, TFMultipleChoiceLoss)
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertForTokenClassification(
     TFRemBertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -429,10 +414,7 @@ class TFRemBertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REMBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., REMBERT_START_DOCSTRING)
 class TFRemBertForQuestionAnswering(TFRemBertPreTrainedModel, TFQuestionAnsweringLoss):
     def __init__(self, config: RemBertConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs

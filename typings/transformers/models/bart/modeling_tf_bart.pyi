@@ -217,10 +217,7 @@ class TFBartMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class TFBartModel(TFBartPretrainedModel):
     _requires_load_weight_prefix = ...
     def __init__(
@@ -273,10 +270,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class TFBartForConditionalGeneration(
     TFBartPretrainedModel,
     TFCausalLanguageModelingLoss,
@@ -343,10 +337,7 @@ class TFBartForConditionalGeneration(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BART_START_DOCSTRING,
-)
+@add_start_docstrings(..., BART_START_DOCSTRING)
 class TFBartForSequenceClassification(
     TFBartPretrainedModel,
     TFSequenceClassificationLoss,

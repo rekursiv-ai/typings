@@ -11,9 +11,7 @@ import numpy as np
 import smdistributed.modelparallel.torch as smp
 import torch
 
-from .utils import (
-    is_sagemaker_mp_enabled,
-)
+from .utils import is_sagemaker_mp_enabled
 
 """
 Torch utilities for the Trainer class.

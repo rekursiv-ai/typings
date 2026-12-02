@@ -128,10 +128,7 @@ class FlaxXGLMPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    XGLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XGLM_START_DOCSTRING)
 class FlaxXGLMModel(FlaxXGLMPreTrainedModel): ...
 
 class FlaxXGLMForCausalLMModule(nn.Module):
@@ -154,10 +151,7 @@ class FlaxXGLMForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any | ndarray | None, ...] | tuple[Any, ...] | tuple[ndarray | None, ...] | ndarray | tuple[()], ...]] | FlaxCausalLMOutputWithCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    XGLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XGLM_START_DOCSTRING)
 class FlaxXGLMForCausalLM(FlaxXGLMPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

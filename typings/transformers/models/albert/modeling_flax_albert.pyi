@@ -204,10 +204,7 @@ class FlaxAlbertModule(nn.Module):
     ):  # -> tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxBaseModelOutputWithPooling:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertModel(FlaxAlbertPreTrainedModel): ...
 
 class FlaxAlbertForPreTrainingModule(nn.Module):
@@ -228,10 +225,7 @@ class FlaxAlbertForPreTrainingModule(nn.Module):
     ):  # -> tuple[Any, Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxAlbertForPreTrainingOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertForPreTraining(FlaxAlbertPreTrainedModel): ...
 
 FLAX_ALBERT_FOR_PRETRAINING_DOCSTRING = ...
@@ -275,10 +269,7 @@ class FlaxAlbertForSequenceClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertForSequenceClassification(FlaxAlbertPreTrainedModel): ...
 
 class FlaxAlbertForMultipleChoiceModule(nn.Module):
@@ -299,10 +290,7 @@ class FlaxAlbertForMultipleChoiceModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxMultipleChoiceModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertForMultipleChoice(FlaxAlbertPreTrainedModel): ...
 
 class FlaxAlbertForTokenClassificationModule(nn.Module):
@@ -323,10 +311,7 @@ class FlaxAlbertForTokenClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | tuple[Any, Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxTokenClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertForTokenClassification(FlaxAlbertPreTrainedModel): ...
 
 class FlaxAlbertForQuestionAnsweringModule(nn.Module):
@@ -347,10 +332,7 @@ class FlaxAlbertForQuestionAnsweringModule(nn.Module):
     ):  # -> tuple[Array, Array, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | tuple[Array, Array, Any, *tuple[Any | tuple[()] | tuple[Any, ...] | tuple[Any], ...]] | FlaxQuestionAnsweringModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class FlaxAlbertForQuestionAnswering(FlaxAlbertPreTrainedModel): ...
 
 __all__ = [

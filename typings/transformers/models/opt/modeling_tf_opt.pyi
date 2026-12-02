@@ -69,10 +69,7 @@ class TFOPTDecoderLayer(keras.layers.Layer):
 
 OPT_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    OPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPT_START_DOCSTRING)
 class TFOPTPreTrainedModel(TFPreTrainedModel):
     config_class = OPTConfig
     base_model_prefix = ...
@@ -132,10 +129,7 @@ class TFOPTMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPT_START_DOCSTRING)
 @keras_serializable
 class TFOPTModel(TFOPTPreTrainedModel):
     config_class = OPTConfig
@@ -171,10 +165,7 @@ class TFOPTModel(TFOPTPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPT_START_DOCSTRING)
 @keras_serializable
 class TFOPTForCausalLM(TFOPTPreTrainedModel, TFCausalLanguageModelingLoss):
     config_class = OPTConfig

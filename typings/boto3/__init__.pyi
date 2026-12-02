@@ -1,11 +1,6 @@
 from typing import Any, Literal, Protocol, TypedDict, overload
 
-__all__ = [
-    "SecretValue",
-    "SecretsManagerClient",
-    "SecretsManagerExceptions",
-    "Session",
-]
+__all__ = ["SecretValue", "SecretsManagerClient", "SecretsManagerExceptions", "Session"]
 
 class SecretValue(TypedDict, total=False):
     Name: str

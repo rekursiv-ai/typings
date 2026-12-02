@@ -306,10 +306,7 @@ class Kosmos2_5TextModel(Kosmos2_5PreTrainedModel):
         **kwargs: Unpack[TransformersKwargs],
     ) -> BaseModelOutputWithPastAndCrossAttentions: ...
 
-@add_start_docstrings(
-    ...,
-    KOSMOS2_5_START_DOCSTRING,
-)
+@add_start_docstrings(..., KOSMOS2_5_START_DOCSTRING)
 class Kosmos2_5Model(Kosmos2_5PreTrainedModel):
     config_class = Kosmos2_5Config
     def __init__(self, config: Kosmos2_5Config) -> None: ...
@@ -341,10 +338,7 @@ class Kosmos2_5Model(Kosmos2_5PreTrainedModel):
         **kwargs: Unpack[TransformersKwargs],
     ) -> Kosmos2_5ModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    KOSMOS2_5_START_DOCSTRING,
-)
+@add_start_docstrings(..., KOSMOS2_5_START_DOCSTRING)
 class Kosmos2_5TextForCausalLM(Kosmos2_5PreTrainedModel):
     config_class = Kosmos2_5TextConfig
     _tied_weights_keys = ...
@@ -389,10 +383,7 @@ class Kosmos2_5TextForCausalLM(Kosmos2_5PreTrainedModel):
     ):  # -> dict[str, Any | Tensor | None]:
         ...
 
-@add_start_docstrings(
-    ...,
-    KOSMOS2_5_START_DOCSTRING,
-)
+@add_start_docstrings(..., KOSMOS2_5_START_DOCSTRING)
 class Kosmos2_5ForConditionalGeneration(Kosmos2_5PreTrainedModel, GenerationMixin):
     config_class = Kosmos2_5Config
     _tied_weights_keys = ...

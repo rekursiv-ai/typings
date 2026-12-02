@@ -113,10 +113,7 @@ class TFGPTJPreTrainedModel(TFPreTrainedModel):
 GPTJ_START_DOCSTRING = ...
 GPTJ_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class TFGPTJModel(TFGPTJPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -144,10 +141,7 @@ class TFGPTJModel(TFGPTJPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class TFGPTJForCausalLM(TFGPTJPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def prepare_inputs_for_generation(
@@ -186,10 +180,7 @@ class TFGPTJForCausalLM(TFGPTJPreTrainedModel, TFCausalLanguageModelingLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class TFGPTJForSequenceClassification(
     TFGPTJPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -224,10 +215,7 @@ class TFGPTJForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPTJ_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTJ_START_DOCSTRING)
 class TFGPTJForQuestionAnswering(TFGPTJPreTrainedModel, TFQuestionAnsweringLoss):
     _keys_to_ignore_on_load_missing = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...

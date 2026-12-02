@@ -1,9 +1,5 @@
 from collections.abc import Callable, Iterator
-from typing import (
-    Any,
-    Self,
-    TypeVar,
-)
+from typing import Any, Self, TypeVar
 
 import threading
 

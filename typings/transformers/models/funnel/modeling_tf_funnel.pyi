@@ -258,10 +258,7 @@ class TFFunnelForPreTrainingOutput(ModelOutput):
 FUNNEL_START_DOCSTRING = ...
 FUNNEL_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelBaseModel(TFFunnelPreTrainedModel):
     def __init__(self, config: FunnelConfig, *inputs, **kwargs) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -289,10 +286,7 @@ class TFFunnelBaseModel(TFFunnelPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelModel(TFFunnelPreTrainedModel):
     def __init__(self, config: FunnelConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -320,10 +314,7 @@ class TFFunnelModel(TFFunnelPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelForPreTraining(TFFunnelPreTrainedModel):
     def __init__(self, config: FunnelConfig, **kwargs) -> None: ...
     @unpack_inputs
@@ -381,10 +372,7 @@ class TFFunnelForMaskedLM(TFFunnelPreTrainedModel, TFMaskedLanguageModelingLoss)
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelForSequenceClassification(
     TFFunnelPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -418,10 +406,7 @@ class TFFunnelForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelForMultipleChoice(TFFunnelPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config: FunnelConfig, *inputs, **kwargs) -> None: ...
     @property
@@ -455,10 +440,7 @@ class TFFunnelForMultipleChoice(TFFunnelPreTrainedModel, TFMultipleChoiceLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelForTokenClassification(
     TFFunnelPreTrainedModel,
     TFTokenClassificationLoss,
@@ -492,10 +474,7 @@ class TFFunnelForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    FUNNEL_START_DOCSTRING,
-)
+@add_start_docstrings(..., FUNNEL_START_DOCSTRING)
 class TFFunnelForQuestionAnswering(TFFunnelPreTrainedModel, TFQuestionAnsweringLoss):
     def __init__(self, config: FunnelConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs

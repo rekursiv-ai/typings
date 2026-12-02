@@ -135,10 +135,7 @@ class FlaxBloomModule(nn.Module):
     ):  # -> tuple[Any | tuple[()] | tuple[Any, ...], ...] | FlaxBaseModelOutputWithPastAndCrossAttentions:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLOOM_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLOOM_START_DOCSTRING)
 class FlaxBloomModel(FlaxBloomPreTrainedModel): ...
 
 class FlaxBloomForCausalLMModule(nn.Module):
@@ -158,10 +155,7 @@ class FlaxBloomForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[()] | tuple[Any, ...], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLOOM_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLOOM_START_DOCSTRING)
 class FlaxBloomForCausalLM(FlaxBloomPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

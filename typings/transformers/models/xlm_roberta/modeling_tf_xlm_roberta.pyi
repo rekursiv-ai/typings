@@ -193,10 +193,7 @@ class TFXLMRobertaPreTrainedModel(TFPreTrainedModel):
     config_class = XLMRobertaConfig
     base_model_prefix = ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaModel(TFXLMRobertaPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -242,10 +239,7 @@ class TFXLMRobertaLMHead(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForMaskedLM(
     TFXLMRobertaPreTrainedModel,
     TFMaskedLanguageModelingLoss,
@@ -284,10 +278,7 @@ class TFXLMRobertaForMaskedLM(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForCausalLM(
     TFXLMRobertaPreTrainedModel,
     TFCausalLanguageModelingLoss,
@@ -341,10 +332,7 @@ class TFXLMRobertaClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForSequenceClassification(
     TFXLMRobertaPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -379,10 +367,7 @@ class TFXLMRobertaForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForMultipleChoice(TFXLMRobertaPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...
@@ -413,10 +398,7 @@ class TFXLMRobertaForMultipleChoice(TFXLMRobertaPreTrainedModel, TFMultipleChoic
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForTokenClassification(
     TFXLMRobertaPreTrainedModel,
     TFTokenClassificationLoss,
@@ -452,10 +434,7 @@ class TFXLMRobertaForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XLM_ROBERTA_START_DOCSTRING,
-)
+@add_start_docstrings(..., XLM_ROBERTA_START_DOCSTRING)
 class TFXLMRobertaForQuestionAnswering(
     TFXLMRobertaPreTrainedModel,
     TFQuestionAnsweringLoss,

@@ -132,10 +132,7 @@ class TFGPT2DoubleHeadsModelOutput(ModelOutput):
 GPT2_START_DOCSTRING = ...
 GPT2_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class TFGPT2Model(TFGPT2PreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -165,10 +162,7 @@ class TFGPT2Model(TFGPT2PreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class TFGPT2LMHeadModel(TFGPT2PreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_output_embeddings(self): ...
@@ -210,10 +204,7 @@ class TFGPT2LMHeadModel(TFGPT2PreTrainedModel, TFCausalLanguageModelingLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class TFGPT2DoubleHeadsModel(TFGPT2PreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -244,10 +235,7 @@ class TFGPT2DoubleHeadsModel(TFGPT2PreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT2_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT2_START_DOCSTRING)
 class TFGPT2ForSequenceClassification(
     TFGPT2PreTrainedModel,
     TFSequenceClassificationLoss,

@@ -139,10 +139,7 @@ class TFResNetMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    RESNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., RESNET_START_DOCSTRING)
 class TFResNetModel(TFResNetPreTrainedModel):
     def __init__(self, config: ResNetConfig, **kwargs) -> None: ...
     @add_start_docstrings_to_model_forward(RESNET_INPUTS_DOCSTRING)
@@ -164,10 +161,7 @@ class TFResNetModel(TFResNetPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    RESNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., RESNET_START_DOCSTRING)
 class TFResNetForImageClassification(
     TFResNetPreTrainedModel,
     TFSequenceClassificationLoss,

@@ -51,10 +51,9 @@ class StubsBuildHook(BuildHookInterface[WheelBuilderConfig]):
     def initialize(self, version: str, build_data: dict[str, object]) -> None:
         del version
         force_include, shared_data = layout(Path(self.root) / "typings")
-        cast(
-            "dict[str, str]",
-            build_data.setdefault("force_include", {}),
-        ).update(force_include)
+        cast("dict[str, str]", build_data.setdefault("force_include", {})).update(
+            force_include,
+        )
         cast("dict[str, str]", build_data.setdefault("shared_data", {})).update(
             shared_data,
         )

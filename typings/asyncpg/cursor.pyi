@@ -14,14 +14,7 @@ from .protocol import (
 _Record = TypeVar("_Record", bound=Record, default=Record)
 
 class CursorFactory(connresource.ConnectionResource, Generic[_Record]):
-    __slots__ = (
-        "_args",
-        "_prefetch",
-        "_query",
-        "_record_class",
-        "_state",
-        "_timeout",
-    )
+    __slots__ = ("_args", "_prefetch", "_query", "_record_class", "_state", "_timeout")
     @overload
     def __init__(
         self,

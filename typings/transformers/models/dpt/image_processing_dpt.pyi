@@ -4,11 +4,7 @@ import numpy as np
 import PIL
 
 from ...image_processing_utils import BaseImageProcessor
-from ...image_utils import (
-    ChannelDimension,
-    ImageInput,
-    PILImageResampling,
-)
+from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
 from ...modeling_outputs import DepthEstimatorOutput
 from ...utils import TensorType, filter_out_non_signature_kwargs
 from ...utils.import_utils import requires

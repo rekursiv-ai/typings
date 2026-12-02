@@ -4,9 +4,7 @@ import torch
 
 from .audio_classification import AudioClassificationPipeline
 from .automatic_speech_recognition import AutomaticSpeechRecognitionPipeline
-from .base import (
-    Pipeline,
-)
+from .base import Pipeline
 from .depth_estimation import DepthEstimationPipeline
 from .document_question_answering import DocumentQuestionAnsweringPipeline
 from .feature_extraction import FeatureExtractionPipeline
@@ -20,12 +18,8 @@ from .image_to_text import ImageToTextPipeline
 from .keypoint_matching import KeypointMatchingPipeline
 from .mask_generation import MaskGenerationPipeline
 from .object_detection import ObjectDetectionPipeline
-from .question_answering import (
-    QuestionAnsweringPipeline,
-)
-from .table_question_answering import (
-    TableQuestionAnsweringPipeline,
-)
+from .question_answering import QuestionAnsweringPipeline
+from .table_question_answering import TableQuestionAnsweringPipeline
 from .text2text_generation import (
     SummarizationPipeline,
     Text2TextGenerationPipeline,
@@ -34,15 +28,11 @@ from .text2text_generation import (
 from .text_classification import TextClassificationPipeline
 from .text_generation import TextGenerationPipeline
 from .text_to_audio import TextToAudioPipeline
-from .token_classification import (
-    TokenClassificationPipeline,
-)
+from .token_classification import TokenClassificationPipeline
 from .video_classification import VideoClassificationPipeline
 from .visual_question_answering import VisualQuestionAnsweringPipeline
 from .zero_shot_audio_classification import ZeroShotAudioClassificationPipeline
-from .zero_shot_classification import (
-    ZeroShotClassificationPipeline,
-)
+from .zero_shot_classification import ZeroShotClassificationPipeline
 from .zero_shot_image_classification import ZeroShotImageClassificationPipeline
 from .zero_shot_object_detection import ZeroShotObjectDetectionPipeline
 from ..configuration_utils import PretrainedConfig

@@ -149,10 +149,7 @@ class FlaxGemmaModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GEMMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., GEMMA_START_DOCSTRING)
 class FlaxGemmaModel(FlaxGemmaPreTrainedModel): ...
 
 class FlaxGemmaForCausalLMModule(nn.Module):
@@ -173,10 +170,7 @@ class FlaxGemmaForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GEMMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., GEMMA_START_DOCSTRING)
 class FlaxGemmaForCausalLM(FlaxGemmaPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

@@ -97,10 +97,7 @@ class TFConvNextPreTrainedModel(TFPreTrainedModel):
 CONVNEXT_START_DOCSTRING = ...
 CONVNEXT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    CONVNEXT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVNEXT_START_DOCSTRING)
 class TFConvNextModel(TFConvNextPreTrainedModel):
     def __init__(self, config, *inputs, add_pooling_layer=..., **kwargs) -> None: ...
     @unpack_inputs
@@ -119,10 +116,7 @@ class TFConvNextModel(TFConvNextPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    CONVNEXT_START_DOCSTRING,
-)
+@add_start_docstrings(..., CONVNEXT_START_DOCSTRING)
 class TFConvNextForImageClassification(
     TFConvNextPreTrainedModel,
     TFSequenceClassificationLoss,

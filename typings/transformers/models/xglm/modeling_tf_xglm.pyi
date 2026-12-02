@@ -119,10 +119,7 @@ class TFXGLMPreTrainedModel(TFPreTrainedModel):
 XGLM_START_DOCSTRING = ...
 XGLM_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    XGLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XGLM_START_DOCSTRING)
 class TFXGLMModel(TFXGLMPreTrainedModel):
     def __init__(
         self,
@@ -159,10 +156,7 @@ class TFXGLMModel(TFXGLMPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    XGLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., XGLM_START_DOCSTRING)
 class TFXGLMForCausalLM(TFXGLMPreTrainedModel, TFCausalLanguageModelingLoss):
     base_model_prefix = ...
     _keys_to_ignore_on_load_missing = ...

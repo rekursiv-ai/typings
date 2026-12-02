@@ -14,9 +14,7 @@ from ...image_utils import (
     ImageInput,
     PILImageResampling,
 )
-from ...utils import (
-    TensorType,
-)
+from ...utils import TensorType
 from ...utils.import_utils import requires
 
 """Image processor class for Deformable DETR."""

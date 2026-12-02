@@ -2,9 +2,7 @@ from typing import (
     Any as Any,
     Unpack as Unpack,
 )
-from typing_extensions import (
-    TypeVarTuple as TypeVarTuple,
-)
+from typing_extensions import TypeVarTuple as TypeVarTuple
 
 import os
 

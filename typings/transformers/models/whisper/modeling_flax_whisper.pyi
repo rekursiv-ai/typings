@@ -241,10 +241,7 @@ class FlaxWhisperPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    WHISPER_START_DOCSTRING,
-)
+@add_start_docstrings(..., WHISPER_START_DOCSTRING)
 class FlaxWhisperModel(FlaxWhisperPreTrainedModel):
     config: WhisperConfig
     dtype: jnp.dtype = ...
@@ -337,10 +334,7 @@ class FlaxWhisperForAudioClassificationModule(nn.Module):
     ):  # -> tuple[Any] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    WHISPER_START_DOCSTRING,
-)
+@add_start_docstrings(..., WHISPER_START_DOCSTRING)
 class FlaxWhisperForAudioClassification(FlaxWhisperPreTrainedModel):
     dtype: jnp.dtype = ...
     def init_weights(

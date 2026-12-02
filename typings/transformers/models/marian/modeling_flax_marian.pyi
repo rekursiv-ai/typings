@@ -250,10 +250,7 @@ class FlaxMarianPreTrainedModel(FlaxPreTrainedModel):
         dropout_rng: PRNGKey = ...,
     ): ...
 
-@add_start_docstrings(
-    ...,
-    MARIAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., MARIAN_START_DOCSTRING)
 class FlaxMarianModel(FlaxMarianPreTrainedModel):
     config: MarianConfig
     dtype: jnp.dtype = ...
@@ -279,10 +276,7 @@ class FlaxMarianMTModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | ndarray | tuple[Any | ndarray | None, ...] | tuple[()] | tuple[ndarray | None, ...], ...]] | FlaxSeq2SeqLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    MARIAN_START_DOCSTRING,
-)
+@add_start_docstrings(..., MARIAN_START_DOCSTRING)
 class FlaxMarianMTModel(FlaxMarianPreTrainedModel):
     dtype: jnp.dtype = ...
     @add_start_docstrings(MARIAN_DECODE_INPUTS_DOCSTRING)

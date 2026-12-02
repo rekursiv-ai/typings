@@ -37,10 +37,7 @@ TJFLAG_LIMITSCANS: int
 
 class TurboJPEG:
     def __init__(self, lib_path: str | None = ...) -> None: ...
-    def decode_header(
-        self,
-        jpeg_buf: bytes,
-    ) -> tuple[int, int, int, int]: ...
+    def decode_header(self, jpeg_buf: bytes) -> tuple[int, int, int, int]: ...
     def decode(
         self,
         jpeg_buf: bytes,

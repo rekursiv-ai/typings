@@ -1,9 +1,5 @@
 from collections.abc import Callable, Generator, KeysView, Sequence
-from typing import (
-    Any,
-    LiteralString,
-    NoReturn,
-)
+from typing import Any, LiteralString, NoReturn
 from typing_extensions import TypeVar
 
 import ast

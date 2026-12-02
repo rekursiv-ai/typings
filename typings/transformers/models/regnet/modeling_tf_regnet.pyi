@@ -143,10 +143,7 @@ class TFRegNetPreTrainedModel(TFPreTrainedModel):
 REGNET_START_DOCSTRING = ...
 REGNET_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    REGNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., REGNET_START_DOCSTRING)
 class TFRegNetModel(TFRegNetPreTrainedModel):
     def __init__(self, config: RegNetConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -168,10 +165,7 @@ class TFRegNetModel(TFRegNetPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    REGNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., REGNET_START_DOCSTRING)
 class TFRegNetForImageClassification(
     TFRegNetPreTrainedModel,
     TFSequenceClassificationLoss,

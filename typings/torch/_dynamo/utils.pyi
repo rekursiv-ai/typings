@@ -14,15 +14,7 @@ from collections.abc import (
 from contextlib import AbstractContextManager, contextmanager
 from functools import lru_cache
 from types import CodeType, MethodWrapperType
-from typing import (
-    Any,
-    ClassVar,
-    Generic,
-    Literal,
-    TypeGuard,
-    TypeVar,
-    overload,
-)
+from typing import Any, ClassVar, Generic, Literal, TypeGuard, TypeVar, overload
 from typing_extensions import ParamSpec, TypeIs
 
 import atexit

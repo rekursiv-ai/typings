@@ -188,10 +188,7 @@ class NezhaForPreTrainingOutput(ModelOutput):
 NEZHA_START_DOCSTRING = ...
 NEZHA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaModel(NezhaPreTrainedModel):
     def __init__(self, config, add_pooling_layer=...) -> None: ...
     def get_input_embeddings(self):  # -> Embedding:
@@ -222,10 +219,7 @@ class NezhaModel(NezhaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | BaseModelOutputWithPoolingAndCrossAttentions: ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForPreTraining(NezhaPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...
@@ -292,10 +286,7 @@ class NezhaForMaskedLM(NezhaPreTrainedModel):
     ):  # -> dict[str, Tensor | Any]:
         ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForNextSentencePrediction(NezhaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -319,10 +310,7 @@ class NezhaForNextSentencePrediction(NezhaPreTrainedModel):
         **kwargs,
     ) -> tuple[torch.Tensor] | NextSentencePredictorOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForSequenceClassification(NezhaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -346,10 +334,7 @@ class NezhaForSequenceClassification(NezhaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | SequenceClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForMultipleChoice(NezhaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -373,10 +358,7 @@ class NezhaForMultipleChoice(NezhaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | MultipleChoiceModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForTokenClassification(NezhaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -400,10 +382,7 @@ class NezhaForTokenClassification(NezhaPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple[torch.Tensor] | TokenClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NEZHA_START_DOCSTRING,
-)
+@add_start_docstrings(..., NEZHA_START_DOCSTRING)
 class NezhaForQuestionAnswering(NezhaPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(

@@ -115,10 +115,7 @@ class GPTSanJapanesePreTrainedModel(PreTrainedModel):
 GPTSAN_JAPANESE_START_DOCSTRING = ...
 GPTSAN_JAPANESE_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    GPTSAN_JAPANESE_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTSAN_JAPANESE_START_DOCSTRING)
 class GPTSanJapaneseModel(GPTSanJapanesePreTrainedModel):
     def __init__(self, config: GPTSanJapaneseConfig) -> None: ...
     def set_input_embeddings(self, new_embeddings):  # -> None:
@@ -142,10 +139,7 @@ class GPTSanJapaneseModel(GPTSanJapanesePreTrainedModel):
         num_precontext: torch.LongTensor | None = ...,
     ) -> MoEModelOutputWithPastAndCrossAttentions | tuple[torch.FloatTensor]: ...
 
-@add_start_docstrings(
-    ...,
-    GPTSAN_JAPANESE_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPTSAN_JAPANESE_START_DOCSTRING)
 class GPTSanJapaneseForConditionalGeneration(GPTSanJapanesePreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config: GPTSanJapaneseConfig) -> None: ...

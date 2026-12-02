@@ -146,10 +146,7 @@ class JukeboxBottleneck(nn.Module):
 
 JUKEBOX_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    JUKEBOX_START_DOCSTRING,
-)
+@add_start_docstrings(..., JUKEBOX_START_DOCSTRING)
 class JukeboxVQVAE(PreTrainedModel):
     config: JukeboxVQVAEConfig
     base_model_prefix = ...
@@ -420,10 +417,7 @@ class JukeboxPreTrainedModel(PreTrainedModel):
 
 JUKEBOX_SAMPLING_INPUT_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    JUKEBOX_START_DOCSTRING,
-)
+@add_start_docstrings(..., JUKEBOX_START_DOCSTRING)
 class JukeboxModel(JukeboxPreTrainedModel):
     _no_split_modules = ...
     def __init__(self, config) -> None: ...
@@ -490,30 +484,21 @@ class JukeboxModel(JukeboxPreTrainedModel):
         n_samples=...,
         **sampling_kwargs,
     ) -> list[torch.LongTensor]: ...
-    @add_start_docstrings(
-        ...,
-        JUKEBOX_SAMPLING_INPUT_DOCSTRING,
-    )
+    @add_start_docstrings(..., JUKEBOX_SAMPLING_INPUT_DOCSTRING)
     def continue_sample(
         self,
         music_tokens,
         labels,
         **sampling_kwargs,
     ) -> list[torch.LongTensor]: ...
-    @add_start_docstrings(
-        ...,
-        JUKEBOX_SAMPLING_INPUT_DOCSTRING,
-    )
+    @add_start_docstrings(..., JUKEBOX_SAMPLING_INPUT_DOCSTRING)
     def upsample(
         self,
         music_tokens,
         labels,
         **sampling_kwargs,
     ) -> list[torch.LongTensor]: ...
-    @add_start_docstrings(
-        ...,
-        JUKEBOX_SAMPLING_INPUT_DOCSTRING,
-    )
+    @add_start_docstrings(..., JUKEBOX_SAMPLING_INPUT_DOCSTRING)
     def primed_sample(
         self,
         raw_audio,

@@ -162,10 +162,7 @@ T5_INPUTS_DOCSTRING = ...
 T5_ENCODER_INPUTS_DOCSTRING = ...
 _HEAD_MASK_WARNING_MSG = ...
 
-@add_start_docstrings(
-    ...,
-    T5_START_DOCSTRING,
-)
+@add_start_docstrings(..., T5_START_DOCSTRING)
 class TFT5Model(TFT5PreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFT5MainLayer:
@@ -252,10 +249,7 @@ class TFT5ForConditionalGeneration(TFT5PreTrainedModel, TFCausalLanguageModeling
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    T5_START_DOCSTRING,
-)
+@add_start_docstrings(..., T5_START_DOCSTRING)
 class TFT5EncoderModel(TFT5PreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFT5MainLayer:

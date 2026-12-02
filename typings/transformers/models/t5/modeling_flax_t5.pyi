@@ -274,10 +274,7 @@ class FlaxT5PreTrainedModel(FlaxPreTrainedModel):
 
 T5_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    T5_START_DOCSTRING,
-)
+@add_start_docstrings(..., T5_START_DOCSTRING)
 class FlaxT5Module(nn.Module):
     config: T5Config
     dtype: jnp.dtype = ...
@@ -302,10 +299,7 @@ class FlaxT5Model(FlaxT5PreTrainedModel): ...
 
 FLAX_T5_MODEL_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    T5_START_DOCSTRING,
-)
+@add_start_docstrings(..., T5_START_DOCSTRING)
 class FlaxT5EncoderModule(nn.Module):
     config: T5Config
     dtype: jnp.dtype = ...

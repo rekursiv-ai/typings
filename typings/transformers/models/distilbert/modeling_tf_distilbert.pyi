@@ -130,10 +130,7 @@ class TFDistilBertPreTrainedModel(TFPreTrainedModel):
 DISTILBERT_START_DOCSTRING = ...
 DISTILBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertModel(TFDistilBertPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -173,10 +170,7 @@ class TFDistilBertLMHead(keras.layers.Layer):
         ...
     def call(self, hidden_states): ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertForMaskedLM(
     TFDistilBertPreTrainedModel,
     TFMaskedLanguageModelingLoss,
@@ -209,10 +203,7 @@ class TFDistilBertForMaskedLM(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertForSequenceClassification(
     TFDistilBertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -242,10 +233,7 @@ class TFDistilBertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertForTokenClassification(
     TFDistilBertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -275,10 +263,7 @@ class TFDistilBertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertForMultipleChoice(TFDistilBertPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -305,10 +290,7 @@ class TFDistilBertForMultipleChoice(TFDistilBertPreTrainedModel, TFMultipleChoic
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    DISTILBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., DISTILBERT_START_DOCSTRING)
 class TFDistilBertForQuestionAnswering(
     TFDistilBertPreTrainedModel,
     TFQuestionAnsweringLoss,

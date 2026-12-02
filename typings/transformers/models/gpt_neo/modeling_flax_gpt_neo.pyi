@@ -140,10 +140,7 @@ class FlaxGPTNeoModule(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | FlaxBaseModelOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT_NEO_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT_NEO_START_DOCSTRING)
 class FlaxGPTNeoModel(FlaxGPTNeoPreTrainedModel): ...
 
 class FlaxGPTNeoForCausalLMModule(nn.Module):
@@ -164,10 +161,7 @@ class FlaxGPTNeoForCausalLMModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any | tuple[Any, ...] | tuple[()], ...]] | FlaxCausalLMOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    GPT_NEO_START_DOCSTRING,
-)
+@add_start_docstrings(..., GPT_NEO_START_DOCSTRING)
 class FlaxGPTNeoForCausalLM(FlaxGPTNeoPreTrainedModel):
     def prepare_inputs_for_generation(
         self,

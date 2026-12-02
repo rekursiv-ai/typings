@@ -1,13 +1,7 @@
 from abc import ABC, abstractmethod
 from collections.abc import Callable, Iterator, MutableMapping, Sequence
 from enum import Enum
-from typing import (
-    Any,
-    ClassVar,
-    Generic,
-    NamedTuple,
-    Self,
-)
+from typing import Any, ClassVar, Generic, NamedTuple, Self
 from typing_extensions import TypeVar
 
 import contextlib

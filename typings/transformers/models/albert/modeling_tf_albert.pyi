@@ -172,10 +172,7 @@ class TFAlbertForPreTrainingOutput(ModelOutput):
 ALBERT_START_DOCSTRING = ...
 ALBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertModel(TFAlbertPreTrainedModel):
     def __init__(self, config: AlbertConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -203,10 +200,7 @@ class TFAlbertModel(TFAlbertPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertForPreTraining(TFAlbertPreTrainedModel, TFAlbertPreTrainingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: AlbertConfig, *inputs, **kwargs) -> None: ...
@@ -273,10 +267,7 @@ class TFAlbertForMaskedLM(TFAlbertPreTrainedModel, TFMaskedLanguageModelingLoss)
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertForSequenceClassification(
     TFAlbertPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -312,10 +303,7 @@ class TFAlbertForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertForTokenClassification(
     TFAlbertPreTrainedModel,
     TFTokenClassificationLoss,
@@ -349,10 +337,7 @@ class TFAlbertForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertForQuestionAnswering(TFAlbertPreTrainedModel, TFQuestionAnsweringLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: AlbertConfig, *inputs, **kwargs) -> None: ...
@@ -387,10 +372,7 @@ class TFAlbertForQuestionAnswering(TFAlbertPreTrainedModel, TFQuestionAnsweringL
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ALBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., ALBERT_START_DOCSTRING)
 class TFAlbertForMultipleChoice(TFAlbertPreTrainedModel, TFMultipleChoiceLoss):
     _keys_to_ignore_on_load_unexpected = ...
     _keys_to_ignore_on_load_missing = ...

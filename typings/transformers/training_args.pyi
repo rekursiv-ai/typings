@@ -17,10 +17,7 @@ from .trainer_utils import (
     SaveStrategy,
     SchedulerType,
 )
-from .utils import (
-    ExplicitEnum,
-    is_accelerate_available,
-)
+from .utils import ExplicitEnum, is_accelerate_available
 
 logger = ...
 log_levels = ...

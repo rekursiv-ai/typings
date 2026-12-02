@@ -89,9 +89,7 @@ def test_a_partial_tree_keeps_its_marker(stubs: Path) -> None:
 
 def test_only_placeholder_trees_ship_as_shared_data(stubs: Path) -> None:
     _, shared_data = layout(stubs)
-    assert shared_data == {
-        str(stubs / "triton"): "share/rekursiv-ai-typings/triton",
-    }
+    assert shared_data == {str(stubs / "triton"): "share/rekursiv-ai-typings/triton"}
 
 
 def test_an_optional_import_ships_a_placeholder(tmp_path: Path) -> None:

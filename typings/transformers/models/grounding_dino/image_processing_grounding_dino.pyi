@@ -9,10 +9,7 @@ from .modeling_grounding_dino import GroundingDinoObjectDetectionOutput
 from ...feature_extraction_utils import BatchFeature
 from ...image_processing_utils import BaseImageProcessor
 from ...image_utils import ChannelDimension, ImageInput, PILImageResampling
-from ...utils import (
-    ExplicitEnum,
-    TensorType,
-)
+from ...utils import ExplicitEnum, TensorType
 
 """Image processor class for Deformable DETR."""
 logger = ...

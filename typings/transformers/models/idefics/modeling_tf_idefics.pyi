@@ -178,10 +178,7 @@ class TFIdeficsGatedCrossAttentionLayer(tf.keras.layers.Layer):
 
 LLAMA_START_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., LLAMA_START_DOCSTRING)
 class TFIdeficsPreTrainedModel(TFPreTrainedModel):
     config_class = IdeficsConfig
     base_model_prefix = ...
@@ -190,10 +187,7 @@ class TFIdeficsPreTrainedModel(TFPreTrainedModel):
 
 LLAMA_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LLAMA_START_DOCSTRING,
-)
+@add_start_docstrings(..., LLAMA_START_DOCSTRING)
 @keras_serializable
 class TFIdeficsMainLayer(tf.keras.layers.Layer):
     config_class = IdeficsConfig

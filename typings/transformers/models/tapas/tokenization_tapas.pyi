@@ -13,12 +13,7 @@ from ...tokenization_utils_base import (
     PreTokenizedInput,
     TextInput,
 )
-from ...utils import (
-    ExplicitEnum,
-    PaddingStrategy,
-    TensorType,
-    add_end_docstrings,
-)
+from ...utils import ExplicitEnum, PaddingStrategy, TensorType, add_end_docstrings
 
 """Tokenization class for TAPAS model."""
 logger = ...

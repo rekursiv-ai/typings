@@ -1,12 +1,7 @@
 from collections.abc import Callable
 from dataclasses import dataclass
 from types import ModuleType
-from typing import (
-    Any,
-    Generic,
-    NoReturn,
-    TypeVar,
-)
+from typing import Any, Generic, NoReturn, TypeVar
 from typing_extensions import deprecated
 
 import contextlib

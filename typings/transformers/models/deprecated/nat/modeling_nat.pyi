@@ -181,10 +181,7 @@ class NatPreTrainedModel(PreTrainedModel):
 NAT_START_DOCSTRING = ...
 NAT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    NAT_START_DOCSTRING,
-)
+@add_start_docstrings(..., NAT_START_DOCSTRING)
 class NatModel(NatPreTrainedModel):
     def __init__(self, config, add_pooling_layer=...) -> None: ...
     def get_input_embeddings(self):  # -> NatPatchEmbeddings:
@@ -205,10 +202,7 @@ class NatModel(NatPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | NatModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NAT_START_DOCSTRING,
-)
+@add_start_docstrings(..., NAT_START_DOCSTRING)
 class NatForImageClassification(NatPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(NAT_INPUTS_DOCSTRING)
@@ -227,10 +221,7 @@ class NatForImageClassification(NatPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | NatImageClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    NAT_START_DOCSTRING,
-)
+@add_start_docstrings(..., NAT_START_DOCSTRING)
 class NatBackbone(NatPreTrainedModel, BackboneMixin):
     def __init__(self, config) -> None: ...
     def get_input_embeddings(self):  # -> NatPatchEmbeddings:

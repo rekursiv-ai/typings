@@ -198,10 +198,7 @@ class TFBlenderbotSmallMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    BLENDERBOT_SMALL_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLENDERBOT_SMALL_START_DOCSTRING)
 class TFBlenderbotSmallModel(TFBlenderbotSmallPreTrainedModel):
     def __init__(self, config: BlenderbotSmallConfig, *inputs, **kwargs) -> None: ...
     def get_encoder(self):  # -> TFBlenderbotSmallEncoder:
@@ -247,10 +244,7 @@ class BiasLayer(keras.layers.Layer):
     def __init__(self, shape, initializer, trainable, name, **kwargs) -> None: ...
     def call(self, x): ...
 
-@add_start_docstrings(
-    ...,
-    BLENDERBOT_SMALL_START_DOCSTRING,
-)
+@add_start_docstrings(..., BLENDERBOT_SMALL_START_DOCSTRING)
 class TFBlenderbotSmallForConditionalGeneration(
     TFBlenderbotSmallPreTrainedModel,
     TFCausalLanguageModelingLoss,

@@ -224,10 +224,7 @@ class TFLayoutLMPreTrainedModel(TFPreTrainedModel):
 LAYOUTLM_START_DOCSTRING = ...
 LAYOUTLM_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLM_START_DOCSTRING)
 class TFLayoutLMModel(TFLayoutLMPreTrainedModel):
     def __init__(self, config: LayoutLMConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -257,10 +254,7 @@ class TFLayoutLMModel(TFLayoutLMPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLM_START_DOCSTRING)
 class TFLayoutLMForMaskedLM(TFLayoutLMPreTrainedModel, TFMaskedLanguageModelingLoss):
     _keys_to_ignore_on_load_unexpected = ...
     def __init__(self, config: LayoutLMConfig, *inputs, **kwargs) -> None: ...
@@ -292,10 +286,7 @@ class TFLayoutLMForMaskedLM(TFLayoutLMPreTrainedModel, TFMaskedLanguageModelingL
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLM_START_DOCSTRING)
 class TFLayoutLMForSequenceClassification(
     TFLayoutLMPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -329,10 +320,7 @@ class TFLayoutLMForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLM_START_DOCSTRING)
 class TFLayoutLMForTokenClassification(
     TFLayoutLMPreTrainedModel,
     TFTokenClassificationLoss,
@@ -366,10 +354,7 @@ class TFLayoutLMForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    LAYOUTLM_START_DOCSTRING,
-)
+@add_start_docstrings(..., LAYOUTLM_START_DOCSTRING)
 class TFLayoutLMForQuestionAnswering(
     TFLayoutLMPreTrainedModel,
     TFQuestionAnsweringLoss,

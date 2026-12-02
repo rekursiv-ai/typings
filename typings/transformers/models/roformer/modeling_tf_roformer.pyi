@@ -218,10 +218,7 @@ class TFRoFormerPreTrainedModel(TFPreTrainedModel):
 ROFORMER_START_DOCSTRING = ...
 ROFORMER_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerModel(TFRoFormerPreTrainedModel):
     def __init__(self, config: RoFormerConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -248,10 +245,7 @@ class TFRoFormerModel(TFRoFormerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForMaskedLM(TFRoFormerPreTrainedModel, TFMaskedLanguageModelingLoss):
     def __init__(self, config: RoFormerConfig, *inputs, **kwargs) -> None: ...
     def get_lm_head(self) -> keras.layers.Layer: ...
@@ -280,10 +274,7 @@ class TFRoFormerForMaskedLM(TFRoFormerPreTrainedModel, TFMaskedLanguageModelingL
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForCausalLM(TFRoFormerPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config: RoFormerConfig, *inputs, **kwargs) -> None: ...
     def get_lm_head(self) -> keras.layers.Layer: ...
@@ -315,10 +306,7 @@ class TFRoFormerClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForSequenceClassification(
     TFRoFormerPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -349,10 +337,7 @@ class TFRoFormerForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForMultipleChoice(TFRoFormerPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config: RoFormerConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -380,10 +365,7 @@ class TFRoFormerForMultipleChoice(TFRoFormerPreTrainedModel, TFMultipleChoiceLos
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForTokenClassification(
     TFRoFormerPreTrainedModel,
     TFTokenClassificationLoss,
@@ -414,10 +396,7 @@ class TFRoFormerForTokenClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    ROFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., ROFORMER_START_DOCSTRING)
 class TFRoFormerForQuestionAnswering(
     TFRoFormerPreTrainedModel,
     TFQuestionAnsweringLoss,

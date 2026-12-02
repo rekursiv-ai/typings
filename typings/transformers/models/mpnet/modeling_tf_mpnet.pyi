@@ -162,10 +162,7 @@ class TFMPNetMainLayer(keras.layers.Layer):
 MPNET_START_DOCSTRING = ...
 MPNET_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    MPNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., MPNET_START_DOCSTRING)
 class TFMPNetModel(TFMPNetPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -244,10 +241,7 @@ class TFMPNetClassificationHead(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MPNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., MPNET_START_DOCSTRING)
 class TFMPNetForSequenceClassification(
     TFMPNetPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -279,10 +273,7 @@ class TFMPNetForSequenceClassification(
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MPNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., MPNET_START_DOCSTRING)
 class TFMPNetForMultipleChoice(TFMPNetPreTrainedModel, TFMultipleChoiceLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -310,10 +301,7 @@ class TFMPNetForMultipleChoice(TFMPNetPreTrainedModel, TFMultipleChoiceLoss):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MPNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., MPNET_START_DOCSTRING)
 class TFMPNetForTokenClassification(TFMPNetPreTrainedModel, TFTokenClassificationLoss):
     _keys_to_ignore_on_load_missing = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...
@@ -342,10 +330,7 @@ class TFMPNetForTokenClassification(TFMPNetPreTrainedModel, TFTokenClassificatio
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    MPNET_START_DOCSTRING,
-)
+@add_start_docstrings(..., MPNET_START_DOCSTRING)
 class TFMPNetForQuestionAnswering(TFMPNetPreTrainedModel, TFQuestionAnsweringLoss):
     _keys_to_ignore_on_load_missing = ...
     def __init__(self, config, *inputs, **kwargs) -> None: ...

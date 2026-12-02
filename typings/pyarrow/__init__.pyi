@@ -67,11 +67,7 @@ class Table:
     schema: Schema
 
     @classmethod
-    def from_pandas(
-        cls,
-        df: Any,
-        preserve_index: bool = ...,
-    ) -> Table: ...
+    def from_pandas(cls, df: Any, preserve_index: bool = ...) -> Table: ...
     @classmethod
     def from_pydict(cls, mapping: dict[str, Any]) -> Table: ...
     @classmethod

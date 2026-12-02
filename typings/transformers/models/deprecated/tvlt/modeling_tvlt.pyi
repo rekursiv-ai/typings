@@ -171,10 +171,7 @@ class TvltPreTrainedModel(PreTrainedModel):
 TVLT_START_DOCSTRING = ...
 TVLT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    TVLT_START_DOCSTRING,
-)
+@add_start_docstrings(..., TVLT_START_DOCSTRING)
 class TvltModel(TvltPreTrainedModel):
     def __init__(self, config) -> None: ...
     def get_input_embeddings(
@@ -210,10 +207,7 @@ class TvltDecoder(nn.Module):
     ):  # -> tuple[Any | tuple[Any, ...] | tuple[()], ...] | TvltDecoderOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    TVLT_START_DOCSTRING,
-)
+@add_start_docstrings(..., TVLT_START_DOCSTRING)
 class TvltForPreTraining(TvltPreTrainedModel):
     def __init__(self, config) -> None: ...
     def patchify_pixel(self, pixel_values):  # -> Tensor:
@@ -258,10 +252,7 @@ class TvltMAEHead(nn.Module):
     def forward(self, hidden_states):  # -> Any:
         ...
 
-@add_start_docstrings(
-    ...,
-    TVLT_START_DOCSTRING,
-)
+@add_start_docstrings(..., TVLT_START_DOCSTRING)
 class TvltForAudioVisualClassification(TvltPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(TVLT_INPUTS_DOCSTRING)

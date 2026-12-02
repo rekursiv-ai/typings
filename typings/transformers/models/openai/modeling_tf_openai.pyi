@@ -102,10 +102,7 @@ class TFOpenAIGPTDoubleHeadsModelOutput(ModelOutput):
 OPENAI_GPT_START_DOCSTRING = ...
 OPENAI_GPT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    OPENAI_GPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPENAI_GPT_START_DOCSTRING)
 class TFOpenAIGPTModel(TFOpenAIGPTPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -131,10 +128,7 @@ class TFOpenAIGPTModel(TFOpenAIGPTPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPENAI_GPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPENAI_GPT_START_DOCSTRING)
 class TFOpenAIGPTLMHeadModel(TFOpenAIGPTPreTrainedModel, TFCausalLanguageModelingLoss):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     def get_output_embeddings(self): ...
@@ -166,10 +160,7 @@ class TFOpenAIGPTLMHeadModel(TFOpenAIGPTPreTrainedModel, TFCausalLanguageModelin
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPENAI_GPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPENAI_GPT_START_DOCSTRING)
 class TFOpenAIGPTDoubleHeadsModel(TFOpenAIGPTPreTrainedModel):
     def __init__(self, config, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -198,10 +189,7 @@ class TFOpenAIGPTDoubleHeadsModel(TFOpenAIGPTPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    OPENAI_GPT_START_DOCSTRING,
-)
+@add_start_docstrings(..., OPENAI_GPT_START_DOCSTRING)
 class TFOpenAIGPTForSequenceClassification(
     TFOpenAIGPTPreTrainedModel,
     TFSequenceClassificationLoss,

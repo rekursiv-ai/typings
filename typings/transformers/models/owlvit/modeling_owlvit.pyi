@@ -10,11 +10,7 @@ from .configuration_owlvit import OwlViTConfig, OwlViTTextConfig, OwlViTVisionCo
 from ...modeling_layers import GradientCheckpointingLayer
 from ...modeling_outputs import BaseModelOutput, BaseModelOutputWithPooling
 from ...modeling_utils import PreTrainedModel
-from ...utils import (
-    ModelOutput,
-    auto_docstring,
-    filter_out_non_signature_kwargs,
-)
+from ...utils import ModelOutput, auto_docstring, filter_out_non_signature_kwargs
 
 """PyTorch OWL-ViT model."""
 logger = ...

@@ -15,9 +15,7 @@ from typing import (
 from typing_extensions import TypedDict
 
 from torch._C._autograd import CreationMeta
-from torch._C._functorch import (
-    CInterpreter,
-)
+from torch._C._functorch import CInterpreter
 from torch._guards import Source
 from torch._subclasses.fake_tensor import FakeTensor, FakeTensorMode
 from torch.fx.experimental.symbolic_shapes import ShapeEnv, SymbolicContext

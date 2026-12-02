@@ -125,10 +125,7 @@ class TFSwiftFormerMainLayer(keras.layers.Layer):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    TFSWIFTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., TFSWIFTFORMER_START_DOCSTRING)
 class TFSwiftFormerModel(TFSwiftFormerPreTrainedModel):
     def __init__(self, config: SwiftFormerConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -143,10 +140,7 @@ class TFSwiftFormerModel(TFSwiftFormerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    TFSWIFTFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., TFSWIFTFORMER_START_DOCSTRING)
 class TFSwiftFormerForImageClassification(TFSwiftFormerPreTrainedModel):
     def __init__(self, config: SwiftFormerConfig, **kwargs) -> None: ...
     def hf_compute_loss(self, labels, logits):  # -> None:

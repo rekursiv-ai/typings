@@ -14,11 +14,7 @@ class Qwen2VLVideoProcessorInitKwargs(VideosKwargs):
     min_frames: int | None
     max_frames: int | None
 
-@add_start_docstrings(
-    ...,
-    BASE_VIDEO_PROCESSOR_DOCSTRING,
-    ...,
-)
+@add_start_docstrings(..., BASE_VIDEO_PROCESSOR_DOCSTRING, ...)
 class Qwen2VLVideoProcessor(BaseVideoProcessor):
     resample = ...
     size = ...

@@ -165,10 +165,7 @@ class QDQBertPreTrainedModel(PreTrainedModel):
 QDQBERT_START_DOCSTRING = ...
 QDQBERT_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertModel(QDQBertPreTrainedModel):
     def __init__(self, config, add_pooling_layer: bool = ...) -> None: ...
     def get_input_embeddings(self):  # -> Embedding:
@@ -200,10 +197,7 @@ class QDQBertModel(QDQBertPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | BaseModelOutputWithPoolingAndCrossAttentions: ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertLMHeadModel(QDQBertPreTrainedModel):
     _tied_weights_keys = ...
     def __init__(self, config) -> None: ...
@@ -283,10 +277,7 @@ class QDQBertForMaskedLM(QDQBertPreTrainedModel):
     ):  # -> dict[str, LongTensor | Any | FloatTensor | None]:
         ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertForNextSentencePrediction(QDQBertPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -311,10 +302,7 @@ class QDQBertForNextSentencePrediction(QDQBertPreTrainedModel):
         **kwargs,
     ) -> tuple | NextSentencePredictorOutput: ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertForSequenceClassification(QDQBertPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -339,10 +327,7 @@ class QDQBertForSequenceClassification(QDQBertPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | SequenceClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertForMultipleChoice(QDQBertPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -367,10 +352,7 @@ class QDQBertForMultipleChoice(QDQBertPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | MultipleChoiceModelOutput: ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertForTokenClassification(QDQBertPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(
@@ -395,10 +377,7 @@ class QDQBertForTokenClassification(QDQBertPreTrainedModel):
         return_dict: bool | None = ...,
     ) -> tuple | TokenClassifierOutput: ...
 
-@add_start_docstrings(
-    ...,
-    QDQBERT_START_DOCSTRING,
-)
+@add_start_docstrings(..., QDQBERT_START_DOCSTRING)
 class QDQBertForQuestionAnswering(QDQBertPreTrainedModel):
     def __init__(self, config) -> None: ...
     @add_start_docstrings_to_model_forward(

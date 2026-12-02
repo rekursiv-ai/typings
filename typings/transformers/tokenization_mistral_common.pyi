@@ -14,9 +14,7 @@ from transformers.tokenization_utils_base import (
 )
 from transformers.utils import PaddingStrategy, TensorType, add_end_docstrings
 from transformers.utils.hub import PushToHubMixin
-from transformers.utils.import_utils import (
-    requires,
-)
+from transformers.utils.import_utils import requires
 
 import numpy as np
 import torch
@@ -66,11 +64,7 @@ class MistralCommonTokenizer(PushToHubMixin):
     def get_vocab(self) -> dict[str, int]: ...
     def __len__(self):  # -> int:
         ...
-    @add_end_docstrings(
-        ENCODE_KWARGS_DOCSTRING,
-        ...,
-        ...,
-    )
+    @add_end_docstrings(ENCODE_KWARGS_DOCSTRING, ..., ...)
     def encode(
         self,
         text: TextInput | EncodedInput,

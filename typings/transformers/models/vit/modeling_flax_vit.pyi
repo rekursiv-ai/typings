@@ -173,10 +173,7 @@ class FlaxViTModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | tuple[Any, Any, *tuple[Any, ...]] | FlaxBaseModelOutputWithPooling:
         ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class FlaxViTModel(FlaxViTPreTrainedModel): ...
 
 FLAX_VISION_MODEL_DOCSTRING = ...
@@ -196,10 +193,7 @@ class FlaxViTForImageClassificationModule(nn.Module):
     ):  # -> tuple[Any, *tuple[Any, ...]] | FlaxSequenceClassifierOutput:
         ...
 
-@add_start_docstrings(
-    ...,
-    VIT_START_DOCSTRING,
-)
+@add_start_docstrings(..., VIT_START_DOCSTRING)
 class FlaxViTForImageClassification(FlaxViTPreTrainedModel): ...
 
 FLAX_VISION_CLASSIF_DOCSTRING = ...

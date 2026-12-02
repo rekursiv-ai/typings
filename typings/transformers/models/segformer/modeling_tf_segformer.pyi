@@ -178,10 +178,7 @@ class TFSegformerPreTrainedModel(TFPreTrainedModel):
 SEGFORMER_START_DOCSTRING = ...
 SEGFORMER_INPUTS_DOCSTRING = ...
 
-@add_start_docstrings(
-    ...,
-    SEGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., SEGFORMER_START_DOCSTRING)
 class TFSegformerModel(TFSegformerPreTrainedModel):
     def __init__(self, config: SegformerConfig, *inputs, **kwargs) -> None: ...
     @unpack_inputs
@@ -206,10 +203,7 @@ class TFSegformerModel(TFSegformerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SEGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., SEGFORMER_START_DOCSTRING)
 class TFSegformerForImageClassification(
     TFSegformerPreTrainedModel,
     TFSequenceClassificationLoss,
@@ -252,10 +246,7 @@ class TFSegformerDecodeHead(TFSegformerPreTrainedModel):
     def build(self, input_shape=...):  # -> None:
         ...
 
-@add_start_docstrings(
-    ...,
-    SEGFORMER_START_DOCSTRING,
-)
+@add_start_docstrings(..., SEGFORMER_START_DOCSTRING)
 class TFSegformerForSemanticSegmentation(TFSegformerPreTrainedModel):
     def __init__(self, config: SegformerConfig, **kwargs) -> None: ...
     def hf_compute_loss(self, logits, labels): ...
