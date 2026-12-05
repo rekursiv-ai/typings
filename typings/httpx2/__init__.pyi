@@ -143,6 +143,7 @@ class Request:
     def content(self) -> bytes: ...
 
 class Response:
+    extensions: dict[str, object]
     def __init__(
         self,
         status_code: int,
