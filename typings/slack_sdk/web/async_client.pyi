@@ -775,6 +775,19 @@ class AsyncWebClient(AsyncBaseClient):
         workflow_ids: str | Sequence[str],
         **kwargs: Any,
     ) -> AsyncSlackResponse: ...
+    async def agents_sessions_setStatus(
+        self,
+        *,
+        channel_id: str,
+        status: str,
+        thread_ts: str | None = ...,
+        title: str | None = ...,
+        initiator_user_id: str | None = ...,
+        icon_emoji: str | None = ...,
+        icon_url: str | None = ...,
+        username: str | None = ...,
+        **kwargs: object,
+    ) -> AsyncSlackResponse: ...
     async def api_test(
         self,
         *,

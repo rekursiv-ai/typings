@@ -23,7 +23,10 @@ class AsyncBaseSocketModeClient:
     message_queue: Queue
     message_listeners: list[
         AsyncWebSocketMessageListener
-        | Callable[[AsyncBaseSocketModeClient, dict, str | None], Awaitable[None]]
+        | Callable[
+            [AsyncBaseSocketModeClient, dict[str, object], str | None],
+            Awaitable[None],
+        ]
     ]
     socket_mode_request_listeners: list[
         AsyncSocketModeRequestListener
