@@ -70,6 +70,9 @@ def cfunc(
     **options: Unpack[_JITOptions],
 ) -> _CFuncWrapper: ...
 
+# The type a dispatcher keys its specializations by, as it types an argument.
+def typeof(val: object) -> Type: ...
+
 # A class whose `__new__` returns `range`; in a parallel kernel the compiler
 # splits the loop, and in Python it is `range`.
 def prange(start: int, stop: int = ..., step: int = ..., /) -> range: ...
