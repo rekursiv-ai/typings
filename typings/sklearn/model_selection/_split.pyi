@@ -44,9 +44,9 @@ class LeavePOut(_UnsupportedGroupCVMixin, BaseCrossValidator):
     def get_n_splits(self, X, y=None, groups=None): ...
 
 class _BaseKFold(BaseCrossValidator, metaclass=ABCMeta):
-    n_splits: Incomplete
-    shuffle: Incomplete
-    random_state: Incomplete
+    n_splits: int
+    shuffle: bool
+    random_state: object
     @abstractmethod
     def __init__(self, n_splits, *, shuffle, random_state): ...
     def split(self, X, y=None, groups=None) -> Generator[Incomplete]: ...
