@@ -5,7 +5,7 @@ from sklearn.utils.metaestimators import _BaseComposition
 __all__ = ["ColumnTransformer", "make_column_selector", "make_column_transformer"]
 
 class ColumnTransformer(TransformerMixin, _BaseComposition):
-    transformers: Incomplete
+    transformers: list[tuple[str, object, object]]
     remainder: Incomplete
     sparse_threshold: Incomplete
     n_jobs: Incomplete
@@ -51,8 +51,8 @@ def make_column_transformer(
 
 class make_column_selector:
     pattern: Incomplete
-    dtype_include: Incomplete
-    dtype_exclude: Incomplete
+    dtype_include: object
+    dtype_exclude: object
     def __init__(
         self,
         pattern=None,
