@@ -9,7 +9,11 @@ from triton.language import (
     standard as standard,
 )
 
-class dtype: ...
+class dtype:
+    primitive_bitwidth: int
+    @property
+    def scalar(self) -> dtype: ...
+    def is_floating(self) -> bool: ...
 
 class pointer_type(dtype):
     element_ty: dtype

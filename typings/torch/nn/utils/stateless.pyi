@@ -1,3 +1,5 @@
+from collections.abc import Mapping
+from contextlib import AbstractContextManager
 from typing import Any
 from typing_extensions import deprecated
 
@@ -14,9 +16,16 @@ __all__ = ["functional_call"]
 def functional_call(
     module: torch.nn.Module,
     parameters_and_buffers: dict[str, Tensor],
-    args: Any | tuple | None = ...,
+    args: Any | tuple[object, ...] | None = ...,
     kwargs: dict[str, Any] | None = ...,
     *,
     tie_weights: bool = ...,
     strict: bool = ...,
 ) -> Any: ...
+def _reparametrize_module(
+    module: torch.nn.Module,
+    parameters_and_buffers: Mapping[str, Tensor],
+    tie_weights: bool = ...,
+    strict: bool = ...,
+    stack_weights: bool = ...,
+) -> AbstractContextManager[None]: ...

@@ -1,0 +1,3 @@
+from sympy.core.function import Function
+
+class Mod(Function): ...

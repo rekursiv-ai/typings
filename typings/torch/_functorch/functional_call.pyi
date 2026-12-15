@@ -1,4 +1,4 @@
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from typing import Any
 
 from torch import Tensor, nn
@@ -10,8 +10,8 @@ import torch
 def functional_call(
     module: torch.nn.Module,
     parameter_and_buffer_dicts: dict[str, Tensor] | Sequence[dict[str, Tensor]],
-    args: Any | tuple | None = ...,
-    kwargs: dict[str, Any] | None = ...,
+    args: object | tuple[object, ...] | None = ...,
+    kwargs: Mapping[str, object] | None = ...,
     *,
     tie_weights: bool = ...,
     strict: bool = ...,
