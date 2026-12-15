@@ -417,6 +417,7 @@ class _FrameLocalResult:
     symbols: dict[str, str] = ...
 
 class ShapeEnv:
+    guards: list[ShapeGuard]
     def __init__(
         self,
         *,

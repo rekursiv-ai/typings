@@ -45,6 +45,17 @@ class IncrementRecursionCount:
 class UnsupportedFakeTensorException(RuntimeError):
     reason: str
 
+class FakeTensorDeviceMismatchError(RuntimeError):
+    func: OpOverload
+    common_device: torch.device
+    device: torch.device
+    def __init__(
+        self,
+        func: OpOverload,
+        common_device: torch.device,
+        device: torch.device,
+    ) -> None: ...
+
 @dataclass
 class DynamicOutputShapeException(RuntimeError):
     func: OpOverload

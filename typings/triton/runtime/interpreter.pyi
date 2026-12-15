@@ -6,6 +6,7 @@ from numpy.typing import NDArray
 
 import numpy as np
 
+from triton import language
 from triton.language import dtype
 
 _P = ParamSpec("_P")
@@ -23,15 +24,45 @@ class InterpretedFunction(Generic[_P, _R]):
 
 class TensorHandle:
     data: NDArray[np.generic]
-    dtype: dtype
-    def __init__(self, data: NDArray[np.generic], dtype: dtype) -> None: ...
+    # Qualified: inside this class body a bare ``dtype`` names the field.
+    dtype: language.dtype
+    def __init__(self, data: NDArray[np.generic], dtype: language.dtype) -> None: ...
+
+type _BinaryOp = Callable[
+    [NDArray[np.generic], NDArray[np.generic]],
+    NDArray[np.generic],
+]
 
 class InterpreterBuilder:
-    def binary_op(
+    # Class-level callables, not methods: tests replace them on the class.
+    binary_op: ClassVar[
+        Callable[
+            [InterpreterBuilder, TensorHandle, TensorHandle, _BinaryOp],
+            TensorHandle,
+        ]
+    ]
+    create_dot: ClassVar[
+        Callable[
+            [
+                InterpreterBuilder,
+                TensorHandle,
+                TensorHandle,
+                TensorHandle,
+                object,
+                object,
+            ],
+            TensorHandle,
+        ]
+    ]
+    create_fp_trunc: ClassVar[
+        Callable[[InterpreterBuilder, TensorHandle, dtype], TensorHandle]
+    ]
+    def cast_impl(self, src: TensorHandle, dst_type: dtype) -> TensorHandle: ...
+    def create_fp_to_fp(
         self,
-        lhs: TensorHandle,
-        rhs: TensorHandle,
-        op: Callable[[NDArray[np.generic], NDArray[np.generic]], NDArray[np.generic]],
+        src: TensorHandle,
+        dst_type: dtype,
+        rounding_mode: object,
     ) -> TensorHandle: ...
 
 # What ``_patch_lang_tensor`` reads of its scope, Triton's ``_LangPatchScope``.
