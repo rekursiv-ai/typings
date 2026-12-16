@@ -15,5 +15,11 @@ class JITFunction(Generic[_P, _R]):
         self,
         grid: tuple[int, ...] | Callable[[dict[str, int]], tuple[int, ...]],
     ) -> Callable[..., object]: ...
+    def warmup(
+        self,
+        *args: object,
+        grid: tuple[int, ...] | Callable[[dict[str, int]], tuple[int, ...]],
+        **kwargs: object,
+    ) -> object: ...
 
 def _normalize_ty(ty: object) -> str: ...

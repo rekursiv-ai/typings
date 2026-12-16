@@ -7,6 +7,7 @@ from triton import (
     runtime as runtime,
     testing as testing,
 )
+from triton.runtime.autotuner import Autotuner
 from triton.runtime.jit import JITFunction as JITFunction
 
 _P = ParamSpec("_P")
@@ -22,12 +23,6 @@ class Config:
         num_warps: int = ...,
         num_stages: int = ...,
     ) -> None: ...
-
-class Autotuner:
-    def __getitem__(
-        self,
-        grid: tuple[int, ...] | Callable[[dict[str, int]], tuple[int, ...]],
-    ) -> Callable[..., object]: ...
 
 def autotune(
     *,
