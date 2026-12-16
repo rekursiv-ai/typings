@@ -1,4 +1,4 @@
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 from types import NotImplementedType
 from typing import Any, Self, TypeVar
 from typing_extensions import ParamSpec
@@ -88,10 +88,10 @@ def sdpa_flop(
     **kwargs,
 ) -> int: ...
 def sdpa_backward_flop_count(
-    grad_out_shape,
-    query_shape,
-    key_shape,
-    value_shape,
+    grad_out_shape: Sequence[int],
+    query_shape: Sequence[int],
+    key_shape: Sequence[int],
+    value_shape: Sequence[int],
 ) -> int: ...
 @register_flop_formula(
     [
