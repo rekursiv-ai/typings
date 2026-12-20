@@ -29,6 +29,19 @@ def hf_hub_download(
     endpoint: str | None = ...,
     tqdm_class: type[tqdm[object]] | None = ...,
 ) -> str: ...
+def snapshot_download(
+    repo_id: str,
+    *,
+    repo_type: str | None = ...,
+    revision: str | None = ...,
+    cache_dir: str | Path | None = ...,
+    local_dir: str | Path | None = ...,
+    token: bool | str | None = ...,
+    local_files_only: bool = ...,
+    allow_patterns: list[str] | str | None = ...,
+    ignore_patterns: list[str] | str | None = ...,
+    max_workers: int = ...,
+) -> str: ...
 def list_repo_files(
     repo_id: str,
     *,
