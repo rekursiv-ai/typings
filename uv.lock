@@ -21,12 +21,14 @@ required-markers = [
 conflicts = [[
     { package = "rekursiv-ai-typings", extra = "cpu" },
     { package = "rekursiv-ai-typings", extra = "cu126" },
+    { package = "rekursiv-ai-typings", extra = "cu128" },
     { package = "rekursiv-ai-typings", extra = "cu130" },
     { package = "rekursiv-ai-typings", extra = "cu132" },
     { package = "rekursiv-ai-typings", extra = "cu134" },
 ], [
     { package = "rekursiv-ai-typings", extra = "cpu" },
     { package = "rekursiv-ai-typings", extra = "cu126" },
+    { package = "rekursiv-ai-typings", extra = "cu128" },
     { package = "rekursiv-ai-typings", extra = "cu130" },
     { package = "rekursiv-ai-typings", extra = "cu134" },
     { package = "rekursiv-ai-typings", group = "default-cuda" },
