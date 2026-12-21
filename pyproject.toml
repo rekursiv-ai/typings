@@ -1,6 +1,12 @@
 # NEVER EDIT THIS FILE!
 # uv sync --all-groups --frozen
 
+# sudo apt-get install curl gh git fd-find nodejs ripgrep rustup -y
+# curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+# rustup default stable
+# curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-binstall-release.sh | bash
+# ./ops/github/shared/install-libjpeg-turbo.sh
+
 [project]
 name = "rekursiv-ai-typings"
 description = "Hand-written type stubs for third-party libraries, for basedpyright and ty."
