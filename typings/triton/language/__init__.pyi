@@ -1,5 +1,5 @@
 from collections.abc import Iterator, Sequence
-from typing import Generic
+from typing import Generic, Literal, overload
 from typing_extensions import TypeVar
 
 import builtins
@@ -136,7 +136,23 @@ def join(a: tensor, b: tensor) -> tensor: ...
 def where(condition: tensor, x: _Scalar, y: _Scalar) -> tensor: ...
 def maximum(x: _Scalar, y: _Scalar) -> tensor: ...
 def minimum(x: _Scalar, y: _Scalar) -> tensor: ...
-def max(x: tensor, axis: int | None = ...) -> tensor: ...
+@overload
+def max(
+    x: tensor,
+    axis: int | None = ...,
+    return_indices: Literal[False] = ...,
+    return_indices_tie_break_left: bool = ...,
+    keep_dims: bool = ...,
+) -> tensor: ...
+@overload
+def max(
+    x: tensor,
+    axis: int | None = ...,
+    *,
+    return_indices: Literal[True],
+    return_indices_tie_break_left: bool = ...,
+    keep_dims: bool = ...,
+) -> tuple[tensor, tensor]: ...
 def argmax(
     x: tensor,
     axis: int | None = ...,
