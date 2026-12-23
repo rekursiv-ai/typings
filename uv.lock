@@ -21,13 +21,6 @@ conflicts = [[
     { package = "rekursiv-ai-typings", extra = "cu130" },
     { package = "rekursiv-ai-typings", extra = "cu132" },
     { package = "rekursiv-ai-typings", extra = "cu134" },
-], [
-    { package = "rekursiv-ai-typings", extra = "cpu" },
-    { package = "rekursiv-ai-typings", extra = "cu126" },
-    { package = "rekursiv-ai-typings", extra = "cu128" },
-    { package = "rekursiv-ai-typings", extra = "cu130" },
-    { package = "rekursiv-ai-typings", extra = "cu134" },
-    { package = "rekursiv-ai-typings", group = "default-cuda" },
 ]]
 
 [[package]]
@@ -80,8 +73,8 @@ wheels = [
 
 [[package]]
 name = "codedoctor"
-version = "0.1.20.dev2+gaa5c2fd5f"
-source = { git = "https://github.com/rekursiv-ai/codedoctor?branch=main#aa5c2fd5fe29c56d970975e7a7f04deaa2f6c9b3" }
+version = "0.1.20.dev3+g30de3dea9"
+source = { git = "https://github.com/rekursiv-ai/codedoctor?branch=main#30de3dea96a95571352ad7f7525c8569e6ae786d" }
 dependencies = [
     { name = "pyyaml" },
     { name = "rignore" },
@@ -98,6 +91,7 @@ coverage = [
 mutation = [
     { name = "libcst" },
     { name = "mutmut" },
+    { name = "numpy" },
     { name = "pytest" },
     { name = "tomlkit" },
     { name = "wrapt" },
@@ -1457,7 +1451,6 @@ wheels = [
 [[package]]
 name = "rekursiv-ai-typings"
 source = { editable = "." }
-default-groups = ["default-cuda", "dev"]
 
 [package.optional-dependencies]
 cpu = [
@@ -1496,17 +1489,13 @@ debug = [
     { name = "ipython" },
     { name = "tqdm" },
 ]
-default-cuda = [
-    { name = "torch" },
-    { name = "torchao" },
-    { name = "torchvision" },
-]
 dev = [
     { name = "basedpyright" },
     { name = "codedoctor", extra = ["coverage", "mutation", "notebook"] },
     { name = "hatchling" },
     { name = "ipython" },
     { name = "nodejs-wheel-binaries" },
+    { name = "numpy" },
     { name = "pre-commit" },
     { name = "pyrefly" },
     { name = "pytest" },
@@ -1515,6 +1504,7 @@ dev = [
     { name = "pytest-xdist" },
     { name = "ruamel-yaml" },
     { name = "ruff" },
+    { name = "torch" },
     { name = "tqdm" },
     { name = "ty" },
     { name = "typos" },
@@ -1528,6 +1518,7 @@ pre-commit = [
     { name = "codedoctor", extra = ["coverage", "mutation", "notebook"] },
     { name = "hatchling" },
     { name = "nodejs-wheel-binaries" },
+    { name = "numpy" },
     { name = "pre-commit" },
     { name = "pyrefly" },
     { name = "pytest" },
@@ -1536,15 +1527,18 @@ pre-commit = [
     { name = "pytest-xdist" },
     { name = "ruamel-yaml" },
     { name = "ruff" },
+    { name = "torch" },
     { name = "ty" },
     { name = "typos" },
 ]
 test = [
     { name = "nodejs-wheel-binaries" },
+    { name = "numpy" },
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "pytest-timeout" },
     { name = "pytest-xdist" },
+    { name = "torch" },
 ]
 typecheck = [
     { name = "basedpyright" },
@@ -1581,17 +1575,13 @@ debug = [
     { name = "ipython", specifier = ">=9.18.0" },
     { name = "tqdm", specifier = ">=4.70.1" },
 ]
-default-cuda = [
-    { name = "torch" },
-    { name = "torchao" },
-    { name = "torchvision" },
-]
 dev = [
     { name = "basedpyright", specifier = ">=1.40.2" },
     { name = "codedoctor", extras = ["coverage", "mutation", "notebook"], git = "https://github.com/rekursiv-ai/codedoctor?branch=main" },
     { name = "hatchling", specifier = ">=1.33.0" },
     { name = "ipython", specifier = ">=9.18.0" },
     { name = "nodejs-wheel-binaries", specifier = ">=24.19.0" },
+    { name = "numpy", specifier = ">=2.5.4" },
     { name = "pre-commit", specifier = ">=4.7.0" },
     { name = "pyrefly", specifier = ">=1.4.0" },
     { name = "pytest", specifier = ">=9.2.0" },
@@ -1600,6 +1590,7 @@ dev = [
     { name = "pytest-xdist", specifier = ">=3.8.0" },
     { name = "ruamel-yaml", specifier = ">=0.18.6" },
     { name = "ruff", specifier = ">=0.17.3" },
+    { name = "torch", specifier = ">=2.11.0" },
     { name = "tqdm", specifier = ">=4.70.1" },
     { name = "ty", specifier = ">=1.2.0" },
     { name = "typos", specifier = ">=1.53.0" },
@@ -1613,6 +1604,7 @@ pre-commit = [
     { name = "codedoctor", extras = ["coverage", "mutation", "notebook"], git = "https://github.com/rekursiv-ai/codedoctor?branch=main" },
     { name = "hatchling", specifier = ">=1.33.0" },
     { name = "nodejs-wheel-binaries", specifier = ">=24.19.0" },
+    { name = "numpy", specifier = ">=2.5.4" },
     { name = "pre-commit", specifier = ">=4.7.0" },
     { name = "pyrefly", specifier = ">=1.4.0" },
     { name = "pytest", specifier = ">=9.2.0" },
@@ -1621,15 +1613,18 @@ pre-commit = [
     { name = "pytest-xdist", specifier = ">=3.8.0" },
     { name = "ruamel-yaml", specifier = ">=0.18.6" },
     { name = "ruff", specifier = ">=0.17.3" },
+    { name = "torch", specifier = ">=2.11.0" },
     { name = "ty", specifier = ">=1.2.0" },
     { name = "typos", specifier = ">=1.53.0" },
 ]
 test = [
     { name = "nodejs-wheel-binaries", specifier = ">=24.19.0" },
+    { name = "numpy", specifier = ">=2.5.4" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "pytest-timeout", specifier = ">=2.4.0" },
     { name = "pytest-xdist", specifier = ">=3.8.0" },
+    { name = "torch", specifier = ">=2.11.0" },
 ]
 typecheck = [
     { name = "basedpyright", specifier = ">=1.40.2" },
