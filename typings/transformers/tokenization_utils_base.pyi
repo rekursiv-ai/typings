@@ -2,7 +2,7 @@ from collections import UserDict
 from collections.abc import Callable, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
-from typing import Any, NamedTuple
+from typing import Any, NamedTuple, Self
 
 import os
 
@@ -257,16 +257,16 @@ class PreTrainedTokenizerBase(_SpecialTokensMixin, PushToHubMixin):
     @classmethod
     def from_pretrained(
         cls,
-        pretrained_model_name_or_path: str | os.PathLike,
-        *init_inputs,
-        cache_dir: str | os.PathLike | None = ...,
+        pretrained_model_name_or_path: str | os.PathLike[str],
+        *init_inputs: object,
+        cache_dir: str | os.PathLike[str] | None = ...,
         force_download: bool = ...,
         local_files_only: bool = ...,
         token: str | bool | None = ...,
         revision: str = ...,
-        trust_remote_code=...,
-        **kwargs,
-    ): ...
+        trust_remote_code: bool = ...,
+        **kwargs: object,
+    ) -> Self: ...
     @classmethod
     def convert_added_tokens(
         cls,
