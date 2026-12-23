@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 
-from torchao.float8.inference import Float8MMConfig, FP8Granularity
+from torchao.float8.inference import Float8MMConfig
+from torchao.float8.types import FP8Granularity
 from torchao.quantization.quantize_.common import KernelPreference, QuantizeTensorKwargs
 from torchao.utils import TorchAOBaseTensor
 
@@ -22,6 +23,12 @@ class Float8Tensor(TorchAOBaseTensor):
     tensor_data_names = ...
     tensor_attribute_names = ...
     optional_tensor_attribute_names = ...
+    qdata: torch.Tensor
+    scale: torch.Tensor
+    block_size: list[int] | None
+    mm_config: Float8MMConfig | None
+    act_quant_kwargs: QuantizeTensorToFloat8Kwargs | None
+    kernel_preference: KernelPreference
     def __new__(
         cls,
         qdata: torch.Tensor,
@@ -57,8 +64,7 @@ class Float8Tensor(TorchAOBaseTensor):
         hp_value_ub: float | None = ...,
         kernel_preference: KernelPreference = ...,
         act_quant_kwargs: QuantizeTensorToFloat8Kwargs | None = ...,
-    ):  # -> Float8Tensor:
-        ...
+    ) -> Float8Tensor: ...
 
 implements = ...
 
