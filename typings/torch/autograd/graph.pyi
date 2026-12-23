@@ -47,6 +47,8 @@ def get_gradient_edge(tensor: torch.Tensor) -> GradientEdge: ...
 def increment_version(tensor: torch.Tensor | Iterable[torch.Tensor]) -> None: ...
 
 class saved_tensors_hooks:
+    pack_hook: Callable[[torch.Tensor], object]
+    unpack_hook: Callable[[Any], torch.Tensor]
     def __init__(
         self,
         pack_hook: Callable[[torch.Tensor], Any],
