@@ -107,7 +107,7 @@ def fused_recurrent_gated_delta_rule(
     gv: torch.Tensor | None = ...,
     beta: torch.Tensor | None = ...,
     scale: float = ...,
-    initial_state: torch.Tensor = ...,
+    initial_state: torch.Tensor | None = ...,
     output_final_state: bool = ...,
     use_qk_l2norm_in_kernel: bool = ...,
     use_gate_in_kernel: bool = ...,
@@ -116,6 +116,6 @@ def fused_recurrent_gated_delta_rule(
     cu_seqlens: torch.LongTensor | None = ...,
     use_exp2: bool = ...,
     transpose_state_layout: bool = ...,
-) -> tuple[torch.Tensor, torch.Tensor]: ...
+) -> tuple[torch.Tensor, torch.Tensor | None]: ...
 
 fused_recurrent_gdn = ...
