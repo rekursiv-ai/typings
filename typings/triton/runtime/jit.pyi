@@ -6,6 +6,7 @@ _P = ParamSpec("_P")
 _R = TypeVar("_R")
 
 class JITFunction(Generic[_P, _R]):
+    run: Callable[..., object]
     @property
     def fn(self) -> FunctionType: ...
     @property
