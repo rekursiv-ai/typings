@@ -301,10 +301,10 @@ class PreTrainedModel(
     @restore_default_dtype
     def from_pretrained(
         cls,
-        pretrained_model_name_or_path: str | os.PathLike | None,
-        *model_args,
-        config: PretrainedConfig | str | os.PathLike | None = ...,
-        cache_dir: str | os.PathLike | None = ...,
+        pretrained_model_name_or_path: str | os.PathLike[str] | None,
+        *model_args: object,
+        config: PretrainedConfig | str | os.PathLike[str] | None = ...,
+        cache_dir: str | os.PathLike[str] | None = ...,
         ignore_mismatched_sizes: bool = ...,
         force_download: bool = ...,
         local_files_only: bool = ...,
@@ -312,7 +312,7 @@ class PreTrainedModel(
         revision: str = ...,
         use_safetensors: bool | None = ...,
         weights_only: bool = ...,
-        **kwargs,
+        **kwargs: object,
     ) -> Self: ...
     def retrieve_modules_from_names(
         self,
