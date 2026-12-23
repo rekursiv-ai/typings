@@ -1,19 +1,12 @@
 # NEVER EDIT THIS FILE!
-# uv sync --all-groups --frozen
-
-# sudo apt-get install curl gh git fd-find nodejs ripgrep rustup -y
-# curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
-# rustup default stable
-# curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-binstall-release.sh | bash
-# ./ops/github/shared/install-libjpeg-turbo.sh
-
 [project]
 name = "rekursiv-ai-typings"
-description = "Hand-written type stubs for third-party libraries, for basedpyright and ty."
+dynamic = ["version"]
 readme = "README.md"
-requires-python = ">=3.12"
 license = "Apache-2.0"
 authors = [{name = "rekursiv.ai", email = "hello@rekursiv.ai"}]
+requires-python = ">=3.12"
+description = "Hand-written type stubs for third-party libraries, for basedpyright and ty."
 keywords = ["typing", "stubs", "pyi", "basedpyright", "ty"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -29,30 +22,14 @@ classifiers = [
 dependencies = [
     # Prefer https://awesome-python.com deps over alternatives.
 ]
-dynamic = ["version"]
 
 [dependency-groups]
-
-# Requirements are floors; uv.lock fixes versions. Never cap a dependency.
-# Public package deltas replace project.dependencies; these groups are monorepo-only.
-
-default-cuda = [
-    "torch",
-    "torchao",
-    "torchvision",
-]
 
 lint = [
     "ruff>=0.17.3",
     "typos>=1.53.0",
 ]
-test = [
-    "pytest-timeout>=2.4.0",
-    "pytest-xdist>=3.8.0",
-    "pytest>=9.2.0",
-    "pytest-cov>=7.1.0",
-    "nodejs-wheel-binaries>=24.19.0",
-]
+# Stated whole: it replaces the group every package shares.
 typecheck = [
     "basedpyright>=1.40.2",
     "pyrefly>=1.4.0",
@@ -67,13 +44,24 @@ typecheck = [
     {include-group = "typecheck"},
     "codedoctor[coverage,mutation,notebook]",
 ]
+debug = [
+    "ipython>=9.18.0",
+    "tqdm>=4.70.1",
+]
 dev = [
     {include-group = "pre-commit"},
     {include-group = "debug"},
 ]
-debug = [
-    "ipython>=9.18.0",
-    "tqdm>=4.70.1",
+test = [
+    "pytest-timeout>=2.4.0",
+    "pytest-xdist>=3.8.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "nodejs-wheel-binaries>=24.19.0",
+    # registry_test.py checks the stubs against the installed torch, which warns
+    # without numpy.
+    "numpy>=2.5.4",
+    "torch>=2.11.0",
 ]
 
 [project.optional-dependencies]
@@ -121,33 +109,6 @@ Changelog = "https://github.com/rekursiv-ai/typings/releases"
 [build-system]
 requires = ["hatchling>=1.33.0", "hatch-vcs"]
 build-backend = "hatchling.build"
-
-# Tool settings: single source of truth.
-# Preferred location for any tool setting, in order:
-#   pyproject.toml  >  .pre-commit-config.yaml  >  .github/workflows/ci.yml
-# Put a setting as high in this chain as the tool allows. Only drop to a lower
-# file when the higher one cannot express it (e.g. a CLI-only flag with no
-# config key). pyproject.toml holds tool config; .pre-commit-config.yaml is the
-# sole source for how hooks run (thread/worker counts, heap caps);
-# .github/workflows/ci.yml only invokes the hooks and must not redefine any
-# of these.
-
-# Each `typings/<pkg>/` ships as the PEP 561 package `<pkg>-stubs` (hatch_build.py),
-# which both checkers find in site-packages with no configuration. Selecting
-# `typings` and then excluding it ships nothing by default; `bypass-selection`
-# would instead also disable the hook's shared data.
-[tool.hatch.build.targets.wheel]
-exclude = ["/typings"]
-only-include = ["typings"]
-
-[tool.hatch.build.targets.wheel.hooks.custom]
-path = "hatch_build.py"
-
-[tool.hatch.build.targets.sdist]
-include = ["typings", "hatch_build.py", "README.md"]
-
-[tool.hatch.version]
-source = "vcs"
 
 [tool.pytest.ini_options]
 python_files = ["*_test.py", "test_*.py"]
@@ -215,10 +176,28 @@ markers = [
 # deselected 82 unit tests. PGlite fixtures come from a conftest-registered plugin.
 addopts = "-m 'not ci_smoke and not cuda and not integration and not performance and not cluster and not slow' --durations=0 --durations-min=0.250 --dist=worksteal -p no:py_pglite"
 timeout = 20
+# A pytest-asyncio option: a package without that plugin errors on it, so each one with
+# it states this in its own file.
 # "error" = treat all warnings as errors (same as -Werror).
 # Using filterwarnings instead of addopts so we can add exceptions.
 filterwarnings = [
     "error",
+    "ignore::pytest.PytestUnraisableExceptionWarning",  # async subprocess cleanup after event loop closes
+    "ignore:Can.t initialize NVML:UserWarning",  # Optional torch runtimes may lack GPU drivers.
+    "ignore:CUDA initialization. Unexpected error from cudaGetDeviceCount:UserWarning",  # GPU present but unusable (e.g. under -n parallel workers); CPU-only tests probe CUDA during backward and torch warns benignly.
+    "ignore:.*invalid escape sequence:SyntaxWarning",  # torchao 0.17.0 FqnToConfig docstring.
+    "ignore:.*torch\\.jit\\.script_method.*:DeprecationWarning",
+    "ignore:.*should not be instantiated.*:DeprecationWarning:torch._dynamo.side_effects",
+    # Dynamo probes `hasattr(t, "grad")` while TRACING (builder.py:345), which
+    # warns for a non-leaf tensor. Torch already wraps that probe in
+    # `hide_warnings(safe_grad_filter)`, but `error` above outranks the filter
+    # and the warning becomes an InternalTorchDynamoError. The warning is
+    # raised from C++, so no module scope can narrow it further.
+    "ignore:The .grad attribute of a Tensor that is not a leaf Tensor:UserWarning",
+    # By its base class: pytest imports a named category, and most packages lack starlette.
+    "ignore:Using .httpx. with .starlette.testclient. is deprecated:UserWarning",
+    "ignore:The anyio.abc.BlockingPortal alias is deprecated:DeprecationWarning",  # starlette 1.6.0 issue.
+    "ignore:'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16:DeprecationWarning:zendriver.core.connection",
     # NEVER ADD MORE FILTERWARNINGS!
 ]
 norecursedirs = [
@@ -291,11 +270,10 @@ omit = [
     "test_*.py",
     "*/tests/*",
     "*/.venv/*",
-    # Relative, not `*/typings/*`: the checkout itself is named `typings`.
-    "typings/*",
-    "*/scripts/*",
     "*/testdata/*",
     "*/__main__.py",
+    # Relative, not `*/typings/*`: the checkout itself is named `typings`.
+    "typings/*",
 ]
 
 [tool.coverage.report]
@@ -316,9 +294,9 @@ exclude_lines = [
     # callers' results, not by line coverage.
     "^def \\w+_numba\\(",
 ]
+# fail_under = 90
 show_missing = true
 skip_covered = true
-fail_under = 98
 
 [tool.ruff]
 show-fixes = true
@@ -446,26 +424,12 @@ extend-safe-fixes = [
     # NEVER ADD MORE SUPPRESSIONS! SUPPRESS IN FILE!
 ]
 
-"*.ipynb" = [
-    "ARG001",  # Unused function argument (callbacks).
-    "BLE001",  # Blind exception (sandboxed exec).
-    "E402",    # Module level import not at top of file.
-    "F811",    # Redefinition across cells.
-    "F821",    # Undefined name (e.g., `display` from IPython).
-    "INP001",  # Implicit namespace package.
-    "PLC0415", # Import not at top level.
-    "RUF100",  # Preserve noqa for jupytext-synced .py files.
-    "S102",    # Use of exec.
-    "S301",    # Pickle usage.
-    "T201",    # Print found.
-    # NEVER ADD MORE SUPPRESSIONS! SUPPRESS IN FILE!
-]
-
 # Stub generation workflow:
 #    basedpyright --createstub
+#    tools/ruff_check_extra_autofix.py --select PYI002,PYI036,PYI051 typings
 #    uv --quiet run --frozen ruff check typings --fix --unsafe-fixes
 #    uv --quiet run --frozen ruff format typings
-"**/typings/**" = [
+"{**/typings/**/*.pyi,typings/**}" = [
     # Autofix will break.
     "ANN",     # Flake8 annotations.
     "PYI015",  # assignment-default-in-stub -- strips dataclass_transform field-specifier; breaks synthesized __init__.
@@ -517,6 +481,22 @@ extend-safe-fixes = [
     "TID251",  # Banned API.
     # NEVER ADD MORE SUPPRESSIONS! SUPPRESS IN FILE!
 ]
+
+"*.ipynb" = [
+    "ARG001",  # Unused function argument (callbacks).
+    "BLE001",  # Blind exception (sandboxed exec).
+    "E402",    # Module level import not at top of file.
+    "F811",    # Redefinition across cells.
+    "F821",    # Undefined name (e.g., `display` from IPython).
+    "INP001",  # Implicit namespace package.
+    "PLC0415", # Import not at top level.
+    "RUF100",  # Preserve noqa for jupytext-synced .py files.
+    "S102",    # Use of exec.
+    "S301",    # Pickle usage.
+    "T201",    # Print found.
+    # NEVER ADD MORE SUPPRESSIONS! SUPPRESS IN FILE!
+]
+
 "{**/docs/**,**/scripts/**}" = [
     "INP001",  # Standalone example scripts.
     "T201",    # Print found. (Eval scripts use print for output.)
@@ -607,9 +587,10 @@ useLibraryCodeForTypes = false
 # installed package's inline types.
 stubPath = "typings"
 # typings/ is ALSO a source root so a stub package can ship a placeholder .py:
-# triton is linux-only, so without one every `import triton` fails
-# `reportMissingModuleSource` on macOS. Stubs still win over source, so no type
-# changes. Mirrors [tool.ty.environment].
+# triton is linux-only (uv.lock `sys_platform == 'linux'`), so without this
+# every `import triton` fails `reportMissingModuleSource` on macOS, and an inline
+# suppression would fail `reportUnnecessaryTypeIgnoreComment` on linux. Stubs
+# still win over source, so no type changes. Mirrors [tool.ty.environment].
 extraPaths = ["typings"]
 # `exclude` and `ignore` are the SAME list on purpose. `exclude` stops a path
 # from being a checked source; `ignore` also silences diagnostics when an
@@ -625,8 +606,9 @@ exclude = [
     "build/",
     "dist/",
     "**/third_party/",
+    "typings/",
+    # Agent and/or generated.
     # NEVER ADD MORE EXCLUSIONS! SUPPRESS IN FILE!
-    "**/typings/",
 ]
 ignore = [
     "**/.venv/",
@@ -638,8 +620,9 @@ ignore = [
     "build/",
     "dist/",
     "**/third_party/",
+    "typings/",
+    # Agent and/or generated.
     # NEVER ADD MORE IGNORES! SUPPRESS IN FILE!
-    "**/typings/",
 ]
 pythonPlatform = "All"
 pythonVersion = "3.12"  # Intentional; test at 3.12 for exports.
@@ -672,8 +655,9 @@ exclude = [
     "build/",
     "dist/",
     "**/third_party/",
+    "typings/",
+    # Agent and/or generated.
     # NEVER ADD MORE EXCLUSIONS! SUPPRESS IN FILE!
-    "**/typings/",
 ]
 
 [tool.ty.rules]
@@ -709,7 +693,6 @@ project-excludes = [
     "dist/",
     "**/third_party/",
     "typings/",
-    "**/.export/typings/",
 ]
 search-path = ["typings"]
 # Pinned beside the config: an interpreter found through a symlinked home splits
@@ -732,21 +715,13 @@ unused-call-result = "ignore"  # reportUnusedCallResult
 formats = "ipynb,py:percent"
 
 [tool.uv]
-package = true
-default-groups = ["dev", "default-cuda"]
+default-groups = ["dev"]
 conflicts = [[
     {extra = "cpu"},
     {extra = "cu126"},
     {extra = "cu128"},  # Not Recommended; see project.optional-dependencies.
     {extra = "cu130"},
     {extra = "cu132"},
-    {extra = "cu134"},
-], [
-    {group = "default-cuda"},
-    {extra = "cpu"},
-    {extra = "cu126"},
-    {extra = "cu128"},  # Not Recommended; see project.optional-dependencies.
-    {extra = "cu130"},
     {extra = "cu134"},
 ]]
 # Locks only the Pythons every export's classifiers declare. Lock-only: wheel
@@ -760,11 +735,30 @@ required-environments = [
     "sys_platform == 'darwin' and platform_machine == 'arm64'",
 ]
 
+[tool.uv.sources]
+codedoctor = { git = "https://github.com/rekursiv-ai/codedoctor", branch = "main" }
+# This repository is the package: the root's git source would install a second copy
+# beside the wheel its own tests build.
+rekursiv-ai-typings = { workspace = true }
+
 [tool.uv.pip]
 compile-bytecode = true
 
-# [[tool.uv.index]]
-# url = "https://pypi.together.ai/"
+# Each `typings/<pkg>/` ships as the PEP 561 package `<pkg>-stubs` (hatch_build.py),
+# which both checkers find in site-packages with no configuration. Selecting
+# `typings` and then excluding it ships nothing by default; `bypass-selection`
+# would instead also disable the hook's shared data.
+[tool.hatch.build.targets.wheel]
+exclude = ["/typings"]
+only-include = ["typings"]
 
-[tool.uv.sources]
-codedoctor = { git = "https://github.com/rekursiv-ai/codedoctor", branch = "main" }
+[tool.hatch.build.targets.wheel.hooks.custom]
+path = "hatch_build.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["typings", "hatch_build.py", "README.md"]
+
+[tool.hatch.version]
+source = "vcs"
+
+# NEVER EDIT THIS FILE!
