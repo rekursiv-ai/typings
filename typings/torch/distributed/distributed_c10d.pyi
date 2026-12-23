@@ -256,6 +256,7 @@ def init_process_group(
     device_id: torch.device | int | None = ...,
 ) -> None: ...
 def destroy_process_group(group: ProcessGroup | None = ...) -> None: ...
+def _abort_process_group(group: ProcessGroup | None = ...) -> None: ...
 def get_rank(group: ProcessGroup | None = ...) -> int: ...
 def get_world_size(group: ProcessGroup | None = ...) -> int: ...
 def isend(
@@ -439,12 +440,12 @@ def reduce_scatter_tensor(
     async_op: bool = ...,
 ) -> Work | None: ...
 def all_to_all_single(
-    output,
-    input,
-    output_split_sizes=...,
-    input_split_sizes=...,
-    group=...,
-    async_op=...,
+    output: Tensor,
+    input: Tensor,
+    output_split_sizes: list[int] | None = ...,
+    input_split_sizes: list[int] | None = ...,
+    group: ProcessGroup | None = ...,
+    async_op: bool = ...,
 ) -> Work | None: ...
 def all_to_all(
     output_tensor_list: list[Tensor],
