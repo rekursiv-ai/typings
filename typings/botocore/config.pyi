@@ -11,4 +11,6 @@ class Config:
         retries: Mapping[str, str | int] | None = ...,
         request_checksum_calculation: Literal["when_supported", "when_required"]
         | None = ...,
+        response_checksum_validation: Literal["when_supported", "when_required"]
+        | None = ...,
     ) -> None: ...

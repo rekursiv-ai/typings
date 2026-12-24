@@ -69,6 +69,12 @@ class S3Parts(TypedDict):
 class S3Written(TypedDict):
     ETag: str
 
+class S3Body(Protocol):
+    def read(self) -> bytes: ...
+
+class S3Read(TypedDict):
+    Body: S3Body
+
 class S3PartCopied(TypedDict):
     CopyPartResult: S3Written
 
@@ -111,6 +117,8 @@ class S3Client(Protocol):
         self,
         operation_name: Literal["list_parts"],
     ) -> S3Paginator[S3PartPage]: ...
+    def get_object(self, *, Bucket: str, Key: str) -> S3Read: ...
+    def delete_object(self, *, Bucket: str, Key: str) -> Mapping[str, object]: ...
     def put_object(
         self,
         *,
