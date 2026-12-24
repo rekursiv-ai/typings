@@ -1099,6 +1099,14 @@ def cosine_similarity(
     dim: int = ...,
     eps: float = ...,
 ) -> Tensor: ...
+def avg_pool1d(
+    input: Tensor,
+    kernel_size: _int | _size,
+    stride: _int | _size | None = None,
+    padding: _int | _size = 0,
+    ceil_mode: bool = False,
+    count_include_pad: bool = True,
+) -> Tensor: ...
 def avg_pool2d(
     input: Tensor,
     kernel_size: int | tuple[int, ...],
