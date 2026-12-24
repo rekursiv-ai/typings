@@ -1,11 +1,14 @@
-from collections.abc import Sequence
+from collections.abc import MutableMapping, Sequence
 from types import TracebackType
 from typing import Any, Self
+
+from anyio.from_thread import BlockingPortal
 
 import httpx2
 
 class TestClient(httpx2.Client):
     app: Any
+    portal: BlockingPortal | None
     def __init__(
         self,
         app: Any,
@@ -33,4 +36,6 @@ class WebSocketTestSession:
     def send_text(self, data: str) -> None: ...
     def send_bytes(self, data: bytes) -> None: ...
     def close(self, code: int = 1000, reason: str | None = None) -> None: ...
+    def receive(self) -> MutableMapping[str, Any]: ...
+    def receive_text(self) -> str: ...
     def receive_bytes(self) -> bytes: ...

@@ -17,11 +17,13 @@ class MTCNN(nn.Module):
         img: ndarray,
         *,
         landmarks: bool,
-    ) -> tuple[
-        Sequence[Sequence[float]] | None,
-        Sequence[float | None],
-        Sequence[Sequence[Sequence[float]]],
-    ]: ...
+    ) -> tuple[ndarray | None, Sequence[float | None], ndarray | None]: ...
+    def extract(
+        self,
+        img: ndarray,
+        batch_boxes: ndarray,
+        save_path: str | None,
+    ) -> Tensor: ...
 
 class InceptionResnetV1(nn.Module):
     def __init__(self, pretrained: str | None = ..., classify: bool = ...) -> None: ...
