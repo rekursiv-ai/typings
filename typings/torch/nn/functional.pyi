@@ -295,6 +295,17 @@ def group_norm(
 
 __all__ += ["group_norm"]
 
+def grouped_mm(
+    mat_a: Tensor,
+    mat_b: Tensor,
+    *,
+    offs: Tensor | None = ...,
+    bias: Tensor | None = ...,
+    out_dtype: _dtype | None = ...,
+) -> Tensor: ...
+
+__all__ += ["grouped_mm"]
+
 def gumbel_softmax(
     logits: Tensor,
     tau: float = ...,

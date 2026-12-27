@@ -100,6 +100,7 @@ class _CudaDeviceProperties:
     minor: int
     total_memory: int
     multi_processor_count: int
+    shared_memory_per_block_optin: int
     is_integrated: int
     is_multi_gpu_board: int
 

@@ -11,6 +11,8 @@ from typing_extensions import ParamSpec as ParamSpec
 
 import io
 
+from torch._dynamo.decorators import set_stance as decorators_set_stance
+
 from . import config as config
 from ._cache import CacheInfo as CacheInfo
 
@@ -79,7 +81,7 @@ def set_stance(
     *,
     skip_guard_eval_unsafe: bool = ...,
     force_backend: str | Callable[..., Any] | None = ...,
-) -> set_stance: ...
+) -> decorators_set_stance: ...
 def set_enable_guard_collectives(enabled: bool) -> bool: ...
 def cudagraph_mark_step_begin() -> None: ...
 def wrap_numpy(fn) -> Callable[..., Any]: ...
