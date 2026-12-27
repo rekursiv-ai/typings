@@ -3588,6 +3588,7 @@ class _CudaDeviceProperties:
     warp_size: _int
     uuid: str
     L2_cache_size: _int
+    shared_memory_per_block_optin: _int
 
 class _SDPAParams:
     query: Tensor
